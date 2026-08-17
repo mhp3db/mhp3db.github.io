@@ -129,6 +129,7 @@ function showCopiedMessage() {
 
 function showMoreInfo(event) {
 	var id = event.currentTarget.id;
+
 	for(var i = 0; i < rows_list.length; i++)
 		if (rows_list[i].id == id) active_row = rows_list[i];
 	if(active_row == null) return;
@@ -222,12 +223,12 @@ function showMoreInfo(event) {
 		top: 0,
 		behavior: "smooth"
 	});
-	window.location.hash = WEAPON_TYPE + (active_row != null ? "&w="+encodeURIComponent(active_row.id) : "");
+	setManualHash(WEAPON_TYPE + (active_row != null ? "&w="+encodeURIComponent(active_row.id) : ""));
 }
 function hideInfo(){
 	document.getElementById("overlay").style.display = "none";
 	document.getElementById("materials-table").style.display = "none";
-	window.location.hash = WEAPON_TYPE;
+	setManualHash(WEAPON_TYPE);
 	anchor_weapon = "";
 }
 
@@ -746,6 +747,16 @@ function main(){
 	window.location.hash = WEAPON_TYPE;
 }
 
+var manualHash = false;
+
+function setManualHash(hash) {
+    manualHash = true;
+    window.location.hash = hash;
+    setTimeout(function() {
+        manualHash = false;
+    }, 50);
+}
+
 function hash(){
 	var a = document.createElement("a");
 	a.style.display = "none";
@@ -773,7 +784,8 @@ window.addEventListener(
   "hashchange",
   () => {
     if(window.location.hash.substring(1).split("&w=")[1] != null){
-	    if(window.location.hash.substring(1).split("&w=")[0] != WEAPON_TYPE) init();
+	    if(manualHash) return;
+		init();
 	    hash();
     }
   },
