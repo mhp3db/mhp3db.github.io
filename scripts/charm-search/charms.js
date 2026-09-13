@@ -50,7 +50,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Sleep 5",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -92,7 +92,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Wide-Range -8",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -414,7 +414,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -442,7 +442,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -855,7 +855,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -904,7 +904,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Para C+ -1",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -1058,7 +1058,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Dragon Res 8",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -1737,7 +1737,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -2661,7 +2661,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Spd Gather -2",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -3291,7 +3291,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -3333,7 +3333,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -3753,7 +3753,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -4411,7 +4411,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -4425,7 +4425,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Cold Res 2",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -5314,7 +5314,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Dragon Res 4",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -5349,7 +5349,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -5993,7 +5993,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -6623,7 +6623,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -6728,7 +6728,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Combo Plus 5",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -6875,7 +6875,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Expert 7",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -7652,7 +7652,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Artillery 2",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -9101,7 +9101,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Ranger -3",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -9430,7 +9430,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -9815,7 +9815,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Exhaust C+ -6",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -10662,7 +10662,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Heat Res -2",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -10879,7 +10879,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Health 5",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -11040,7 +11040,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "1"
@@ -11082,7 +11082,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "ThunderRes -8",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -11292,7 +11292,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Precision -4",
     "Charm Slot": "1",
     "Table No.": "1"
@@ -12685,7 +12685,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Combo Plus -8",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -12832,7 +12832,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Exhaust C+ 8",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -13056,7 +13056,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Gluttony 5",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -13196,7 +13196,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Health -7",
     "Charm Slot": "1",
     "Table No.": "1"
@@ -13966,7 +13966,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Whim 2",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -14064,7 +14064,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -14449,7 +14449,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Antiseptic -6",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -16346,7 +16346,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Pierce S+ 4",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -16500,7 +16500,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Slice S+ -2",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -16710,7 +16710,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -17172,7 +17172,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -17802,7 +17802,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Status -4",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -18026,7 +18026,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "1"
@@ -18047,7 +18047,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Dungmaster -9",
     "Charm Slot": "1",
     "Table No.": "1"
@@ -18593,7 +18593,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Sense -10",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -18803,7 +18803,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "1"
@@ -18852,7 +18852,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Whim 1",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -19013,7 +19013,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "1"
@@ -21162,7 +21162,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Tremor Res -2",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -21540,7 +21540,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -21967,7 +21967,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -22842,7 +22842,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -23059,7 +23059,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Bomb Boost 4",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -23871,7 +23871,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "1"
@@ -24298,7 +24298,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -24508,7 +24508,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Gluttony 5",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -24564,7 +24564,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -24655,7 +24655,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -24851,7 +24851,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Heat Res -6",
     "Charm Slot": "1",
     "Table No.": "1"
@@ -25243,7 +25243,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Hunger 7",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -25509,7 +25509,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Maestro 5",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -25565,7 +25565,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Paralysis -2",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -25922,7 +25922,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Expert 2",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -26146,7 +26146,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Combo Plus 6",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -26160,7 +26160,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Precision 3",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -26475,7 +26475,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Anti-Theft -5",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -26783,7 +26783,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Dragon Res 3",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -27077,7 +27077,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Defense -1",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -27210,7 +27210,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Defense -6",
     "Charm Slot": "1",
     "Table No.": "1"
@@ -27847,7 +27847,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Dragon Res -2",
     "Charm Slot": "2",
     "Table No.": "1"
@@ -28274,7 +28274,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Transportr 4",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -28358,7 +28358,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -28743,7 +28743,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Perception 1",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -28883,7 +28883,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Poison 6",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -29065,7 +29065,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Artillery 7",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -29331,7 +29331,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Stun 2",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -29520,7 +29520,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "1"
@@ -29989,7 +29989,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Perception -3",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -30003,7 +30003,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -30080,7 +30080,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Crag S+ -5",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -30395,7 +30395,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Crag S+ -6",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -30577,7 +30577,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Stun -7",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -30717,7 +30717,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Gluttony 8",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -30857,7 +30857,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -32411,7 +32411,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -32971,7 +32971,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Gathering 9",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -33335,7 +33335,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Fire Res 7",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -33454,7 +33454,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Perception -1",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -33594,7 +33594,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Ice Res -5",
     "Charm Slot": "1",
     "Table No.": "1"
@@ -34357,7 +34357,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "SpeedSetup -3",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -34525,7 +34525,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -34770,7 +34770,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -35939,7 +35939,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Clust S+ -6",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -36051,7 +36051,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Defense -1",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -36660,7 +36660,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "1"
@@ -36961,7 +36961,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -37591,7 +37591,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Def Lock -1",
     "Charm Slot": "1",
     "Table No.": "1"
@@ -37626,7 +37626,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -37668,7 +37668,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "C. Range C+ 6",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -37689,7 +37689,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Pierce S+ 7",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -37738,7 +37738,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Attack -5",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -37990,7 +37990,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Fire Atk 7",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -38032,7 +38032,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Attack -1",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -38459,7 +38459,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Tranquilzr -3",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -38599,7 +38599,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Normal Up 1",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -38782,7 +38782,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Sharpness 4",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "1",
     "Table No.": "1"
   },
@@ -38802,7 +38802,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Wide-Range 5",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -38900,7 +38900,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Constitutn 2",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -38935,7 +38935,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -38950,7 +38950,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Protection 4",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "2",
     "Table No.": "1"
   },
@@ -39040,7 +39040,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Sharpness -2",
     "Charm Slot": "1",
     "Table No.": "1"
@@ -39201,7 +39201,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Defense -4",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -39327,7 +39327,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Stamina -3",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -39768,7 +39768,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Maestro -4",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -40189,7 +40189,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Status 2",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -40343,7 +40343,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Sharpness 2",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "1",
     "Table No.": "1"
   },
@@ -40566,7 +40566,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Handicraft -3",
     "Charm Slot": "1",
     "Table No.": "1"
@@ -40622,7 +40622,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -40650,7 +40650,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Tenderizer 1",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -40916,7 +40916,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Constitutn 4",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -41350,7 +41350,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Pierce Up 1",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -41379,7 +41379,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Hearing 2",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -41539,7 +41539,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Guard Up 3",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -41616,7 +41616,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -41952,7 +41952,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "1"
@@ -42337,7 +42337,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Handicraft -3",
     "Charm Slot": "1",
     "Table No.": "1"
@@ -42351,7 +42351,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -42394,7 +42394,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Tranquilzr 4",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -42708,7 +42708,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Handicraft 3",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -42806,7 +42806,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -43045,7 +43045,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Status 3",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -43086,7 +43086,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Eating 2",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -43163,8 +43163,8 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
-    "Skill 2": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "2",
     "Table No.": "1"
   },
@@ -43471,7 +43471,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Normal Up -1",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -43485,7 +43485,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Hearing -1",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -43506,7 +43506,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Evade Dist -1",
     "Charm Slot": "1",
     "Table No.": "1"
@@ -43926,7 +43926,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "1"
@@ -43982,7 +43982,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Sharpness -2",
     "Charm Slot": "2",
     "Table No.": "1"
@@ -44102,7 +44102,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "FastCharge 4",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -44480,7 +44480,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "KO 3",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -44668,7 +44668,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Artillery -6",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -44732,7 +44732,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "FastCharge 1",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -44913,7 +44913,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Rapid Fire 3",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -45487,7 +45487,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -45564,7 +45564,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Wind Res 2",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -45613,7 +45613,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Psychic 9",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -45655,7 +45655,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -45943,7 +45943,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "ElementAtk 3",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -46173,7 +46173,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "ThunderRes 10",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -46264,7 +46264,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Status 3",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -46516,7 +46516,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -47202,7 +47202,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Sharpness 2",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -47224,7 +47224,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Tranquilzr 4",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -47244,7 +47244,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "1"
@@ -47433,7 +47433,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Rapid Fire -1",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -48105,7 +48105,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -48581,7 +48581,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Water Res -5",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -48644,7 +48644,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Fire Atk 6",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -48756,7 +48756,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "PunishDraw 3",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -48813,7 +48813,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "PunishDraw 4",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -48826,7 +48826,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Water Res -2",
     "Charm Slot": "1",
     "Table No.": "1"
@@ -49260,7 +49260,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Expert -1",
     "Charm Slot": "1",
     "Table No.": "1"
@@ -49373,7 +49373,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "KO 1",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -49485,7 +49485,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "PunishDraw 3",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -49765,7 +49765,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fencing 3",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -51101,7 +51101,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Sharpness 1",
     "Charm Slot": "1",
     "Table No.": "1"
@@ -51381,7 +51381,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Dragon Atk 1",
     "Charm Slot": "1",
     "Table No.": "1"
@@ -51494,7 +51494,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Protection 5",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -51697,7 +51697,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Wind Res 3",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -51711,7 +51711,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Sharpness 1",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -51767,7 +51767,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "ThundrAtk 2",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -51899,7 +51899,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Destroyer 1",
     "Charm Slot": "1",
     "Table No.": "1"
@@ -52340,8 +52340,8 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
-    "Skill 2": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -53327,7 +53327,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "1"
@@ -53349,7 +53349,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Rapid Fire 1",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -53579,7 +53579,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Eating -2",
     "Charm Slot": "1",
     "Table No.": "1"
@@ -53859,7 +53859,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Fire Atk -3",
     "Charm Slot": "1",
     "Table No.": "1"
@@ -54293,7 +54293,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -54370,7 +54370,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -54447,7 +54447,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Guard -3",
     "Charm Slot": "1",
     "Table No.": "1"
@@ -54573,7 +54573,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -54587,7 +54587,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Dragon Res -5",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -54650,7 +54650,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -54818,7 +54818,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Sheathing 4",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -55049,7 +55049,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -55211,7 +55211,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Ice Atk 7",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -55330,14 +55330,14 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "KO 1",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "1"
   },
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stam Drain 1",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -55778,7 +55778,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "ThundrAtk 4",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -55792,7 +55792,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Tranquilzr 5",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -55882,7 +55882,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Expert -9",
     "Charm Slot": "2",
     "Table No.": "1"
@@ -56281,7 +56281,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Pellet Up 3",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -56309,14 +56309,14 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Rapid Fire 1",
     "Charm Slot": "0",
     "Table No.": "1"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Tranquilzr 3",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -56324,7 +56324,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Recoil 5",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -56351,7 +56351,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -56785,7 +56785,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Defense -4",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -56834,7 +56834,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "1"
@@ -56961,7 +56961,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stam Recov 2",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "2",
     "Table No.": "1"
   },
@@ -57024,7 +57024,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Evade Dist 5",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -57268,7 +57268,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Hearing 2",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -57339,7 +57339,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Sheathing 2",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "2",
     "Table No.": "1"
   },
@@ -57429,7 +57429,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -57549,7 +57549,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Eating 5",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -57590,7 +57590,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -58143,7 +58143,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Hearing 3",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -58206,7 +58206,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Rec Level 3",
     "Charm Slot": "1",
     "Table No.": "1"
@@ -58535,7 +58535,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Dragon Atk 2",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -58543,7 +58543,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Pellet Up 5",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -58843,7 +58843,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Fate 3",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -59124,7 +59124,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Constitutn 4",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -59179,7 +59179,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Artillery 6",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -59424,7 +59424,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "ThundrAtk -5",
     "Charm Slot": "3",
     "Table No.": "1"
@@ -59564,7 +59564,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -59662,7 +59662,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Wide-Range -8",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -59711,7 +59711,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Recoil 3",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -59921,7 +59921,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Sheathing -5",
     "Charm Slot": "1",
     "Table No.": "1"
@@ -59949,7 +59949,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Fire Res 7",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -60467,7 +60467,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -60488,7 +60488,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Protection 7",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -60593,7 +60593,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Dragon Atk 5",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -60642,7 +60642,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "1"
@@ -61097,7 +61097,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Maestro -4",
     "Charm Slot": "1",
     "Table No.": "1"
@@ -61223,7 +61223,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "KO 1",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -61329,7 +61329,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Handicraft 1",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "1",
     "Table No.": "1"
   },
@@ -61714,7 +61714,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Gloves Off 1",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -61930,7 +61930,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Wind Res -1",
     "Charm Slot": "2",
     "Table No.": "1"
@@ -62000,7 +62000,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Psychic 10",
     "Charm Slot": "1",
     "Table No.": "1"
@@ -62077,7 +62077,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Crit Draw -2",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -62189,7 +62189,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Rec Speed -9",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -62329,14 +62329,14 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -62645,7 +62645,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Guard 4",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -62673,7 +62673,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Pellet Up 2",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -62736,7 +62736,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Protection 7",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -62883,7 +62883,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "PunishDraw 2",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -63071,7 +63071,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -63372,7 +63372,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Maestro 1",
     "Charm Slot": "1",
     "Table No.": "1"
@@ -63680,7 +63680,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "1"
@@ -63932,7 +63932,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Stun 8",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -64324,7 +64324,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Wind Res 3",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -64800,7 +64800,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Dragon Res -10",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -65052,7 +65052,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -65073,7 +65073,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Eating 3",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -65108,7 +65108,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Dragon Atk 4",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -65486,7 +65486,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Rec Level 1",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -65606,7 +65606,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Status 4",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -65781,7 +65781,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fire Atk 2",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -65808,7 +65808,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Maestro -4",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -65997,7 +65997,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Tranquilzr 3",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -66201,7 +66201,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Handicraft 3",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -66348,7 +66348,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Destroyer 1",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -66648,7 +66648,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Loading -2",
     "Charm Slot": "2",
     "Table No.": "1"
@@ -66837,7 +66837,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Psychic 3",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -67572,7 +67572,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Stamina 1",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -67895,7 +67895,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Evasion 3",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -68385,7 +68385,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stam Recov 1",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -68447,7 +68447,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Gloves Off -3",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -68510,7 +68510,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Status 4",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -68657,7 +68657,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -68979,7 +68979,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Hearing -2",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -69063,7 +69063,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "1"
@@ -69273,7 +69273,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Bomb Boost -7",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -69351,7 +69351,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Guard Up 2",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -69763,7 +69763,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Wind Res 2",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -69833,7 +69833,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Rec Level -1",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -69946,13 +69946,13 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "KO 4",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "1"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Stam Drain -2",
     "Charm Slot": "1",
     "Table No.": "1"
@@ -70344,7 +70344,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "3",
     "Table No.": "1"
@@ -70478,7 +70478,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "KO 4",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -70492,7 +70492,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Constitutn 3",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "3",
     "Table No.": "1"
   },
@@ -70646,7 +70646,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Pellet Up 5",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -70751,7 +70751,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Destroyer 5",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -71052,7 +71052,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Blight Res 1",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -71156,7 +71156,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "FastCharge 1",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -71205,7 +71205,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -71856,7 +71856,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "KO -1",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -72277,13 +72277,13 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Sheathing 5",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "1"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "1"
@@ -72298,7 +72298,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Loading 4",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -72542,7 +72542,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Eating 3",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -73012,7 +73012,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Handicraft 2",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "3",
     "Table No.": "1"
   },
@@ -73257,7 +73257,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Guard 2",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "1",
     "Table No.": "1"
   },
@@ -73557,7 +73557,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "1"
@@ -73907,7 +73907,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -74075,7 +74075,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Fire Atk 6",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -74293,7 +74293,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Hearing 1",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "1",
     "Table No.": "1"
   },
@@ -74439,7 +74439,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "FastCharge 1",
     "Charm Slot": "3",
     "Table No.": "1"
@@ -74930,7 +74930,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stamina 3",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "1"
   },
@@ -75034,7 +75034,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Maestro 4",
     "Charm Slot": "0",
     "Table No.": "1"
@@ -75244,7 +75244,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Rec Speed -1",
     "Charm Slot": "1",
     "Table No.": "1"
@@ -75657,7 +75657,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Sleep 2",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -76147,7 +76147,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Status -2",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -76322,7 +76322,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -77449,7 +77449,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -78541,7 +78541,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -78625,7 +78625,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Pellet S+ -7",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -78709,7 +78709,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Def Lock -10",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -79059,7 +79059,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -79556,7 +79556,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Status 2",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -79612,7 +79612,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Pellet S+ -1",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -79745,7 +79745,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -79864,7 +79864,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -80193,7 +80193,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -80536,7 +80536,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "2"
@@ -80760,7 +80760,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Rec Speed -2",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -81033,7 +81033,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Def Lock 2",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -81565,7 +81565,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Clust S+ 10",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -81698,7 +81698,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Ice Res -1",
     "Charm Slot": "1",
     "Table No.": "2"
@@ -81761,7 +81761,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Heat Res 9",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -81782,14 +81782,14 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Defense -7",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -81915,7 +81915,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Defense -6",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -82167,7 +82167,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -82398,7 +82398,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Combo Plus -7",
     "Charm Slot": "1",
     "Table No.": "2"
@@ -82468,7 +82468,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -82671,7 +82671,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Paralysis -6",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -83133,7 +83133,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Status 1",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -83308,7 +83308,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Sense 10",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -83413,7 +83413,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Gathering -1",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -83700,7 +83700,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -83889,7 +83889,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Stun -9",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -84029,7 +84029,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Poison C+ -3",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -84127,7 +84127,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -84190,7 +84190,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Fire Res 6",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -84372,7 +84372,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Poison C+ 5",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -84519,7 +84519,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Whim -3",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -84834,14 +84834,14 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Power C+ 3",
     "Charm Slot": "0",
     "Table No.": "2"
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -85086,7 +85086,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -86045,7 +86045,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "LastingPwr -9",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -86332,7 +86332,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Sleep -8",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -87417,7 +87417,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Health 6",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -87466,7 +87466,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Exhaust C+ -10",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -87697,7 +87697,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -87837,7 +87837,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "2"
@@ -88348,7 +88348,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -88572,7 +88572,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Pellet S+ -8",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -88726,7 +88726,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Mud/Snow -4",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -89468,7 +89468,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -89629,7 +89629,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -89937,7 +89937,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -91113,7 +91113,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Sleep C+ -6",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -91295,7 +91295,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -92212,7 +92212,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Transportr 3",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -92513,7 +92513,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Pierce S+ 6",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -94396,7 +94396,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Maestro 2",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -95215,7 +95215,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Ranger -6",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -95397,7 +95397,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Hunger -7",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -95747,7 +95747,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Transportr 7",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -95971,7 +95971,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -96195,7 +96195,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Status 2",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -96503,7 +96503,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Sleep -7",
     "Charm Slot": "1",
     "Table No.": "2"
@@ -97014,7 +97014,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Slice S+ 3",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -97287,7 +97287,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Paralysis -10",
     "Charm Slot": "1",
     "Table No.": "2"
@@ -97497,7 +97497,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -97623,7 +97623,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -98428,7 +98428,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Precision 1",
     "Charm Slot": "1",
     "Table No.": "2"
@@ -99387,7 +99387,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Artillery 5",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -99800,7 +99800,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Def Lock 2",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -100773,7 +100773,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -100934,7 +100934,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -100976,7 +100976,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Exhaust C+ -2",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -101053,7 +101053,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -101081,7 +101081,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Combo Rate -3",
     "Charm Slot": "1",
     "Table No.": "2"
@@ -101347,7 +101347,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Ice Res -2",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -101676,7 +101676,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "2"
@@ -102131,7 +102131,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Health 1",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -102229,7 +102229,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Def Lock -7",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -102992,7 +102992,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Stun -5",
     "Charm Slot": "1",
     "Table No.": "2"
@@ -103006,7 +103006,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Spd Gather 3",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -103846,7 +103846,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Precision 2",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -104168,7 +104168,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Heat Res 9",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -104504,7 +104504,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Dungmaster -10",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -105939,7 +105939,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -106149,7 +106149,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -107458,7 +107458,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Precision -2",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -108809,7 +108809,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Status -1",
     "Charm Slot": "1",
     "Table No.": "2"
@@ -110041,7 +110041,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Perception -8",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -110307,7 +110307,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -111133,7 +111133,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Anti-Theft 7",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -111644,7 +111644,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Combo Plus 3",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -111700,7 +111700,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -111889,7 +111889,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Slice S+ -5",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -112827,14 +112827,14 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Dungmaster 4",
     "Charm Slot": "0",
     "Table No.": "2"
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Anti-Theft 9",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -112869,7 +112869,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Transportr -4",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -113352,7 +113352,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Sleep 6",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -113450,7 +113450,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "2"
@@ -113520,7 +113520,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Rec Speed -7",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -113689,13 +113689,13 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Wind Res 1",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "2"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Fate 1",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -113717,7 +113717,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Tranquilzr 2",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -113765,8 +113765,8 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
-    "Skill 2": "Reload Speed -1",
+    "Skill 1": "Reload Spd 5",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -113856,7 +113856,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -114101,7 +114101,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -114129,7 +114129,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Blight Res -2",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -114276,7 +114276,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Expert -3",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -114613,7 +114613,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Carving 5",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -114732,7 +114732,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Status 3",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -114836,7 +114836,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "2"
@@ -114872,7 +114872,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Constitutn 3",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -114976,7 +114976,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Handicraft 3",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -115033,7 +115033,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Dragon Atk 2",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "1",
     "Table No.": "2"
   },
@@ -115082,7 +115082,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fencing 3",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -115152,7 +115152,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Carving 5",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -115180,7 +115180,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Handicraft 2",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -115446,7 +115446,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Status 5",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -115501,7 +115501,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Tenderizer 2",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -116061,7 +116061,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -116194,7 +116194,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Stun 8",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -116328,7 +116328,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fire Atk 4",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -116481,7 +116481,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Stamina -1",
     "Charm Slot": "2",
     "Table No.": "2"
@@ -116489,7 +116489,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Normal Up 3",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -116572,7 +116572,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Hunger -10",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -116817,7 +116817,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -116999,7 +116999,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -117027,7 +117027,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Stam Drain -1",
     "Charm Slot": "1",
     "Table No.": "2"
@@ -117230,7 +117230,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -117287,7 +117287,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fire Atk 7",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -117539,7 +117539,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Evasion 3",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -117853,7 +117853,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Stamina 1",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -118210,7 +118210,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -118504,7 +118504,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Handicraft 2",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -118658,7 +118658,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Status -9",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -118952,7 +118952,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Fate 2",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -118994,7 +118994,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -119148,7 +119148,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Dragon Atk -6",
     "Charm Slot": "1",
     "Table No.": "2"
@@ -119197,7 +119197,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Evade Dist -2",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -119379,7 +119379,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Stam Drain 3",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -119519,7 +119519,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Tenderizer -3",
     "Charm Slot": "2",
     "Table No.": "2"
@@ -119632,7 +119632,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Wind Res 1",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -119849,7 +119849,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Protection 5",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -119981,7 +119981,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Normal Up -2",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -120038,7 +120038,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "ThundrAtk 7",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "1",
     "Table No.": "2"
   },
@@ -120324,7 +120324,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Artillery -7",
     "Charm Slot": "1",
     "Table No.": "2"
@@ -121024,7 +121024,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Stun 3",
     "Charm Slot": "1",
     "Table No.": "2"
@@ -121298,7 +121298,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Evasion 4",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -121325,7 +121325,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Hunger -10",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -121403,7 +121403,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Recoil 3",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -121444,7 +121444,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Artillery -6",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -121675,7 +121675,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Sharpener -9",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -121683,7 +121683,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "KO 5",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "1",
     "Table No.": "2"
   },
@@ -121710,7 +121710,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Stam Recov -3",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -122102,7 +122102,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Sheathing 2",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -122207,7 +122207,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -122242,7 +122242,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -122606,7 +122606,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "2"
@@ -122655,7 +122655,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Loading 3",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -122718,7 +122718,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Pellet Up -2",
     "Charm Slot": "2",
     "Table No.": "2"
@@ -122788,7 +122788,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -123320,7 +123320,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Sheathing -8",
     "Charm Slot": "1",
     "Table No.": "2"
@@ -123678,7 +123678,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Hearing 2",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "1",
     "Table No.": "2"
   },
@@ -123992,7 +123992,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Blight Res 1",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -124006,7 +124006,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Psychic 9",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -124035,7 +124035,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Handicraft 2",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -124076,7 +124076,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Stam Recov -3",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -124294,7 +124294,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Gloves Off 4",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "1",
     "Table No.": "2"
   },
@@ -124475,7 +124475,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Loading 2",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -124489,7 +124489,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "ThunderRes -2",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -124671,7 +124671,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Sheathing 3",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -124721,7 +124721,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Protection 7",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -124735,7 +124735,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Gloves Off 1",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -124951,7 +124951,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Sharpness 2",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -125274,7 +125274,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Wind Res 1",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "1",
     "Table No.": "2"
   },
@@ -125854,7 +125854,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Destroyer 1",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -125945,7 +125945,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Stun -7",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -126205,7 +126205,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Rapid Fire 3",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -126302,7 +126302,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Pellet Up -3",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -126470,7 +126470,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -126673,7 +126673,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Fire Res -9",
     "Charm Slot": "1",
     "Table No.": "2"
@@ -126757,7 +126757,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -127884,7 +127884,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Stam Drain -3",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -127982,7 +127982,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Hunger -1",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -128241,7 +128241,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "2"
@@ -128802,7 +128802,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Hearing 5",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -128878,7 +128878,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Recoil 3",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -129655,7 +129655,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Sharpener -9",
     "Charm Slot": "1",
     "Table No.": "2"
@@ -129711,7 +129711,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Pierce Up -2",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -130012,14 +130012,14 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Status 3",
     "Charm Slot": "0",
     "Table No.": "2"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Evade Dist -3",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -130132,7 +130132,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Rec Level 6",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -130229,7 +130229,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -130614,7 +130614,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Constitutn -1",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -130677,7 +130677,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Health 10",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -130755,7 +130755,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Sheathing 4",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "1",
     "Table No.": "2"
   },
@@ -130866,7 +130866,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "KO -2",
     "Charm Slot": "1",
     "Table No.": "2"
@@ -131048,7 +131048,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -131461,7 +131461,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Artillery 7",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -131615,7 +131615,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -131630,7 +131630,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Dragon Atk 4",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -131692,7 +131692,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Expert 5",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -131763,7 +131763,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Pierce Up 5",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -132071,7 +132071,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Pellet Up 5",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -132091,8 +132091,8 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
-    "Skill 2": "Reload Speed 2",
+    "Skill 1": "Reload Spd 4",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -132217,7 +132217,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Sheathing 4",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -132532,7 +132532,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Sharpness 1",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -132602,7 +132602,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Rec Speed -9",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -132707,14 +132707,14 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Crit Draw 3",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -133316,7 +133316,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Sheathing 4",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -133393,7 +133393,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -133597,7 +133597,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "FastCharge 5",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -133681,7 +133681,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "ElementAtk 4",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -134492,7 +134492,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -134570,7 +134570,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stamina 1",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -134590,7 +134590,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Status 4",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -134829,7 +134829,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Rec Level 5",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -134975,7 +134975,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Rapid Fire 2",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -135003,7 +135003,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Protection -3",
     "Charm Slot": "1",
     "Table No.": "2"
@@ -135368,7 +135368,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stam Recov 5",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -135577,7 +135577,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Guard -3",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -135591,7 +135591,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "ThundrAtk 2",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -135647,7 +135647,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Status -1",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -136033,7 +136033,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Wind Res 4",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -136221,7 +136221,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -136362,7 +136362,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Normal Up 3",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "2",
     "Table No.": "2"
   },
@@ -136544,7 +136544,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fire Atk 2",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "1",
     "Table No.": "2"
   },
@@ -136788,7 +136788,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Blight Res -1",
     "Charm Slot": "1",
     "Table No.": "2"
@@ -136936,7 +136936,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Loading 2",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "1",
     "Table No.": "2"
   },
@@ -136949,7 +136949,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Expert 8",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -136985,7 +136985,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Rapid Fire 2",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "2",
     "Table No.": "2"
   },
@@ -137047,7 +137047,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -137090,7 +137090,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Blight Res 4",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "1",
     "Table No.": "2"
   },
@@ -137278,7 +137278,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "2"
@@ -137684,7 +137684,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -137699,7 +137699,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Tenderizer 3",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -138132,7 +138132,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Ice Res -3",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -138405,7 +138405,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -138503,7 +138503,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Wind Res -7",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -138860,7 +138860,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Ice Atk -8",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -139539,7 +139539,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Carving -3",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -139623,7 +139623,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Stam Recov 2",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -139736,7 +139736,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Evade Dist 1",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "3",
     "Table No.": "2"
   },
@@ -140142,7 +140142,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Status 6",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -140260,7 +140260,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Crit Draw 3",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -140324,7 +140324,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Status 3",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -140491,7 +140491,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Fate -1",
     "Charm Slot": "2",
     "Table No.": "2"
@@ -140722,7 +140722,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Water Res -2",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -140793,7 +140793,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Potential 3",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "1",
     "Table No.": "2"
   },
@@ -140974,7 +140974,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Pierce Up 3",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -141009,7 +141009,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -141724,7 +141724,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Tenderizer 2",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "1",
     "Table No.": "2"
   },
@@ -141905,7 +141905,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Wide-Range -4",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -141996,8 +141996,8 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
-    "Skill 2": "Reload Speed -3",
+    "Skill 1": "Reload Spd 3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "2",
     "Table No.": "2"
   },
@@ -142087,7 +142087,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Attack -9",
     "Charm Slot": "1",
     "Table No.": "2"
@@ -142115,7 +142115,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Guard Up -3",
     "Charm Slot": "2",
     "Table No.": "2"
@@ -142136,7 +142136,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "2"
@@ -142158,7 +142158,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Sheathing 2",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -143005,7 +143005,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fire Atk 3",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -143026,7 +143026,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Blight Res 1",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -143039,7 +143039,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -143194,7 +143194,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "KO 2",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -143844,7 +143844,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "2"
@@ -145034,7 +145034,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Crit Draw 2",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -145237,7 +145237,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Artillery 7",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -145286,7 +145286,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Stun -7",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -145608,7 +145608,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -145798,13 +145798,13 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stam Recov 5",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "2"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -146231,7 +146231,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Carving 1",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -146294,7 +146294,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -146554,7 +146554,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Sharpness 5",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -147358,7 +147358,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Defense 9",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -147449,7 +147449,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Fire Atk 6",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -147645,7 +147645,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Ice Res -2",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -147841,7 +147841,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -148898,7 +148898,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Attack -1",
     "Charm Slot": "2",
     "Table No.": "2"
@@ -149304,7 +149304,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Rapid Fire -3",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -149347,7 +149347,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stam Drain 2",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -149738,7 +149738,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Rec Level -1",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -150732,7 +150732,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Blight Res 3",
     "Charm Slot": "0",
     "Table No.": "2"
@@ -150928,7 +150928,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "2"
@@ -151012,7 +151012,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Wide-Range -6",
     "Charm Slot": "1",
     "Table No.": "2"
@@ -151069,7 +151069,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Water Atk 7",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -151188,7 +151188,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Normal Up 1",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "2"
   },
@@ -151607,7 +151607,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -151628,7 +151628,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Normal S+ -7",
     "Charm Slot": "1",
     "Table No.": "3"
@@ -152181,7 +152181,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Tremor Res -9",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -152419,7 +152419,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Paralysis 4",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -152741,7 +152741,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Fire Res -7",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -152755,7 +152755,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -152790,7 +152790,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "LastingPwr 10",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -152951,7 +152951,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -153693,7 +153693,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Slice S+ -3",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -153868,7 +153868,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Sense 5",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -154540,7 +154540,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Tremor Res 1",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -155485,14 +155485,14 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Defense -5",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -155716,7 +155716,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -156311,7 +156311,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -157473,7 +157473,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Sense -10",
     "Charm Slot": "1",
     "Table No.": "3"
@@ -157872,7 +157872,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -158236,7 +158236,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -158383,7 +158383,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Slice S+ 4",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -158467,7 +158467,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -158649,7 +158649,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -158992,14 +158992,14 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "3"
@@ -159356,7 +159356,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -159391,7 +159391,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Power C+ -1",
     "Charm Slot": "1",
     "Table No.": "3"
@@ -159832,7 +159832,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "3"
@@ -160343,7 +160343,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Sleep -4",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -160469,7 +160469,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "3"
@@ -161659,7 +161659,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Gathering 11",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -161820,7 +161820,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Sleep -5",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -162100,7 +162100,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Attack 4",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -162324,7 +162324,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -162380,7 +162380,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -162506,7 +162506,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -163374,7 +163374,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Spd Gather -5",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -164424,7 +164424,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Expert 3",
     "Charm Slot": "1",
     "Table No.": "3"
@@ -164935,7 +164935,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Rec Speed -3",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -165026,7 +165026,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -166027,7 +166027,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -166545,7 +166545,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Ice Res -6",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -166734,7 +166734,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -166874,7 +166874,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -167609,7 +167609,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Rec Speed 2",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -167973,7 +167973,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -169240,7 +169240,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Sleep -6",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -169681,7 +169681,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Para C+ -10",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -169905,7 +169905,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Gathering 11",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -170542,7 +170542,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -170752,7 +170752,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Combo Rate 13",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -170829,7 +170829,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -170906,7 +170906,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -171193,7 +171193,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Cold Res 9",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -171613,7 +171613,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Bomb Boost -7",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -172712,7 +172712,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -173307,7 +173307,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Power C+ -8",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -173615,7 +173615,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Water Res 1",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -173783,7 +173783,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Dungmaster 8",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -173888,7 +173888,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "3"
@@ -174175,7 +174175,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Dragon Res 6",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -174441,7 +174441,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -174476,7 +174476,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Tremor Res 5",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -174903,7 +174903,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Fire Res -3",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -175554,7 +175554,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Mud/Snow 8",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -176009,7 +176009,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -176247,7 +176247,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Ranger -9",
     "Charm Slot": "1",
     "Table No.": "3"
@@ -176436,7 +176436,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -176884,7 +176884,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -177654,7 +177654,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Water Res -9",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -178340,7 +178340,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Stun 10",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -178550,7 +178550,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Paralysis 3",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -178564,7 +178564,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -178725,7 +178725,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -179285,7 +179285,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -179852,7 +179852,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -180188,7 +180188,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -180412,7 +180412,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Para C+ 3",
     "Charm Slot": "1",
     "Table No.": "3"
@@ -181028,7 +181028,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Sleep -8",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -181070,7 +181070,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Hunger -10",
     "Charm Slot": "1",
     "Table No.": "3"
@@ -181112,7 +181112,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -181329,7 +181329,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -181966,7 +181966,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Heat Res 2",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -182050,7 +182050,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Tremor Res 1",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -182316,7 +182316,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "3"
@@ -182939,7 +182939,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Cold Res -8",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -183079,7 +183079,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Spd Gather -10",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -183632,7 +183632,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -183772,7 +183772,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Combo Plus 1",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -184031,7 +184031,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Fire Res 1",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -184045,7 +184045,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -184101,14 +184101,14 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Pellet S+ -9",
     "Charm Slot": "0",
     "Table No.": "3"
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Rec Speed -4",
     "Charm Slot": "1",
     "Table No.": "3"
@@ -184318,7 +184318,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -184675,7 +184675,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -185130,7 +185130,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "3"
@@ -185851,7 +185851,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Hunger 3",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -186005,7 +186005,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Gluttony 9",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -186348,7 +186348,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Mud/Snow 6",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -186453,7 +186453,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -187013,7 +187013,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Mud/Snow 8",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -187237,7 +187237,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Slice S+ -6",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -187314,7 +187314,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Ice Res -5",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -187370,7 +187370,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Spd Gather -8",
     "Charm Slot": "1",
     "Table No.": "3"
@@ -188399,7 +188399,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Sleep C+ 8",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -188525,7 +188525,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "3"
@@ -188735,7 +188735,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -189002,7 +189002,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Guard Up 5",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -189463,7 +189463,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "3"
@@ -189597,7 +189597,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Sharpness 4",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -189653,7 +189653,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Sharpness 5",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -189750,7 +189750,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "3"
@@ -189863,7 +189863,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Handicraft 5",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "2",
     "Table No.": "3"
   },
@@ -189911,7 +189911,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "PunishDraw -3",
     "Charm Slot": "1",
     "Table No.": "3"
@@ -190072,7 +190072,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Sheathing -1",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -190506,7 +190506,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Dragon Atk -1",
     "Charm Slot": "1",
     "Table No.": "3"
@@ -190821,7 +190821,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Potential 1",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -190835,7 +190835,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -191052,7 +191052,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Status 1",
     "Charm Slot": "1",
     "Table No.": "3"
@@ -191403,7 +191403,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Evasion 4",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -191451,7 +191451,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "FastCharge 2",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -191528,8 +191528,8 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
-    "Skill 2": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -191682,7 +191682,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Artillery -9",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -191969,7 +191969,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "3"
@@ -192179,7 +192179,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Sharpness -3",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -192277,7 +192277,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Potential -1",
     "Charm Slot": "1",
     "Table No.": "3"
@@ -192438,7 +192438,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Ice Res -2",
     "Charm Slot": "2",
     "Table No.": "3"
@@ -192649,7 +192649,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Loading 4",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -192943,7 +192943,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stam Drain 3",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -192970,7 +192970,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "ThundrAtk 3",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -193342,7 +193342,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Tranquilzr 1",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -193657,7 +193657,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fate 3",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -193685,7 +193685,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Evade Dist 4",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -193741,7 +193741,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Rec Level 2",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -193902,7 +193902,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Blight Res 2",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -194412,7 +194412,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Potential -1",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -194853,7 +194853,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Tranquilzr 2",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -194931,7 +194931,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Pierce Up 3",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -195043,14 +195043,14 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fencing 1",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "3"
   },
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Crit Draw 1",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -195175,7 +195175,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Artillery 8",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -195441,7 +195441,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "PunishDraw -2",
     "Charm Slot": "1",
     "Table No.": "3"
@@ -195861,7 +195861,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -195910,7 +195910,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Evade Dist -1",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -195987,7 +195987,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Potential 3",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -196029,7 +196029,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Artillery 10",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -196533,7 +196533,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "ElementAtk -2",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -196610,7 +196610,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Tenderizer 3",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -196897,7 +196897,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "3"
@@ -197080,7 +197080,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "PunishDraw 2",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -197171,13 +197171,13 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stam Drain 1",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "3"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Ice Res -5",
     "Charm Slot": "1",
     "Table No.": "3"
@@ -197227,7 +197227,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Pellet Up 2",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "1",
     "Table No.": "3"
   },
@@ -197863,15 +197863,15 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Tenderizer 2",
     "Charm Slot": "0",
     "Table No.": "3"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
-    "Skill 2": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "2",
     "Table No.": "3"
   },
@@ -198178,7 +198178,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Hunger -8",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -198199,7 +198199,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Ice Res 11",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -198885,7 +198885,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -199229,7 +199229,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Carving 4",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -199481,14 +199481,14 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stamina 5",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "3"
   },
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Status 1",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -200012,7 +200012,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Sheathing 1",
     "Charm Slot": "3",
     "Table No.": "3"
@@ -200104,7 +200104,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Normal Up 4",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -200117,8 +200117,8 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
-    "Skill 2": "Reload Speed -1",
+    "Skill 1": "Reload Spd 2",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -200348,7 +200348,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -200376,7 +200376,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Water Atk -1",
     "Charm Slot": "3",
     "Table No.": "3"
@@ -200391,7 +200391,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Destroyer 3",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -200446,7 +200446,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "3"
@@ -200544,7 +200544,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Sharpener 3",
     "Charm Slot": "1",
     "Table No.": "3"
@@ -200607,7 +200607,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "PunishDraw 2",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -200684,7 +200684,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Psychic 7",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -200915,7 +200915,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Protection 9",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -201146,7 +201146,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Bomb Boost 9",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -201258,7 +201258,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -201469,7 +201469,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Crit Draw 4",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -201503,7 +201503,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Sharpener 5",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -202617,7 +202617,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "ThundrAtk 3",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -203134,7 +203134,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "3"
@@ -203288,7 +203288,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "KO -1",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -203765,7 +203765,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Eating 2",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -203834,7 +203834,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Rec Speed 5",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -204135,7 +204135,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Normal Up -3",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -204254,7 +204254,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Status 1",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -204730,7 +204730,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Rec Speed -3",
     "Charm Slot": "2",
     "Table No.": "3"
@@ -204828,7 +204828,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "ThundrAtk 7",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -204842,7 +204842,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Fate 1",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -204989,7 +204989,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Hunger 8",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -205060,7 +205060,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Constitutn 2",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -205269,7 +205269,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Hunger -6",
     "Charm Slot": "1",
     "Table No.": "3"
@@ -206200,7 +206200,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "3"
@@ -206698,7 +206698,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Constitutn 5",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -206830,7 +206830,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Potential 1",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -207502,7 +207502,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Crit Draw -2",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -207810,7 +207810,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Water Atk -7",
     "Charm Slot": "1",
     "Table No.": "3"
@@ -207951,7 +207951,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fire Atk 6",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -208076,7 +208076,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Tranquilzr 2",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -208237,7 +208237,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Stun -5",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -208377,7 +208377,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -209259,7 +209259,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Water Res 11",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -209442,7 +209442,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stam Drain 5",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -209574,7 +209574,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Guard 4",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -209609,7 +209609,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Rec Speed 8",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -209771,7 +209771,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Sheathing 6",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -209805,14 +209805,14 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Pellet Up -3",
     "Charm Slot": "0",
     "Table No.": "3"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "FastCharge -2",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -210078,7 +210078,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "3"
@@ -210316,7 +210316,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Crit Draw 3",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -210505,7 +210505,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Pellet Up -1",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -210526,7 +210526,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "3"
@@ -211016,7 +211016,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Artillery 7",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -211100,7 +211100,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "3"
@@ -211290,7 +211290,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stamina 3",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -211437,7 +211437,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stam Drain 6",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -211814,7 +211814,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Guard 1",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -212346,7 +212346,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -212507,7 +212507,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "3"
@@ -213138,7 +213138,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Recoil 1",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "2",
     "Table No.": "3"
   },
@@ -214930,7 +214930,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "KO 5",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -215091,7 +215091,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Destroyer 5",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -215364,7 +215364,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Hearing 4",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -215546,7 +215546,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Carving 5",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -216301,7 +216301,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "ThunderRes 13",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -216518,7 +216518,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "ThundrAtk -8",
     "Charm Slot": "1",
     "Table No.": "3"
@@ -217351,7 +217351,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Guard Up -3",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -217478,7 +217478,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Dragon Atk 4",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -217604,7 +217604,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Crit Draw 5",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -217764,7 +217764,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Stam Drain -1",
     "Charm Slot": "1",
     "Table No.": "3"
@@ -218247,7 +218247,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Wide-Range 5",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -218562,7 +218562,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Attack -1",
     "Charm Slot": "2",
     "Table No.": "3"
@@ -218730,7 +218730,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Ice Res -3",
     "Charm Slot": "1",
     "Table No.": "3"
@@ -218773,7 +218773,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Status 1",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "2",
     "Table No.": "3"
   },
@@ -219109,7 +219109,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "ElementAtk 1",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -219248,7 +219248,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -219445,7 +219445,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Potential 6",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -219661,7 +219661,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "ElementAtk 2",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -219941,7 +219941,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -219955,7 +219955,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "3"
@@ -220361,7 +220361,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -220543,7 +220543,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Normal Up 3",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -220753,7 +220753,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Fire Res -2",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -220943,7 +220943,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Sheathing 2",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -221103,7 +221103,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Rec Level -2",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -221523,7 +221523,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -221887,7 +221887,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Sharpness -2",
     "Charm Slot": "1",
     "Table No.": "3"
@@ -221944,7 +221944,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Water Atk 5",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -222105,7 +222105,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Pierce Up 1",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "2",
     "Table No.": "3"
   },
@@ -222202,7 +222202,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Artillery -4",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -222651,7 +222651,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Potential 1",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "2",
     "Table No.": "3"
   },
@@ -222685,8 +222685,8 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
-    "Skill 2": "Reload Speed 3",
+    "Skill 1": "Reload Spd 1",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -222854,7 +222854,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Sharpness 1",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -223385,7 +223385,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "ThundrAtk 8",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -223462,7 +223462,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Dragon Res 5",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -223567,7 +223567,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Water Atk 8",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -223616,7 +223616,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Tranquilzr -2",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -223834,7 +223834,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Gloves Off 4",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -223889,7 +223889,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Health 3",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -223973,7 +223973,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Loading 3",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -224604,14 +224604,14 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Potential 4",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "3"
   },
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fate 1",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -224701,7 +224701,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -224792,7 +224792,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Wide-Range 2",
     "Charm Slot": "1",
     "Table No.": "3"
@@ -225136,7 +225136,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Dragon Atk 1",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -225206,7 +225206,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Tranquilzr 3",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -225226,7 +225226,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -225331,7 +225331,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Ice Atk 5",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -225793,7 +225793,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "3"
@@ -226556,7 +226556,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Recoil 3",
     "Charm Slot": "0",
     "Table No.": "3"
@@ -226711,7 +226711,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Hearing 3",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "3"
   },
@@ -226899,7 +226899,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Heat Res 3",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -226948,7 +226948,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -227144,7 +227144,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Combo Rate -10",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -227557,7 +227557,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Bomb Boost -4",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -227697,7 +227697,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -228369,7 +228369,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Status 4",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -228817,7 +228817,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Hunger -3",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -229174,7 +229174,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "4"
@@ -229251,7 +229251,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Ice Res 10",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -229650,7 +229650,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "4"
@@ -230000,7 +230000,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "4"
@@ -230168,7 +230168,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Anti-Theft -7",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -230378,7 +230378,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Fire Res 10",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -231477,7 +231477,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Wide-Range 4",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -231876,7 +231876,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "4"
@@ -232681,7 +232681,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -233661,7 +233661,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Water Res 10",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -233682,7 +233682,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Artillery 7",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -234060,7 +234060,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Wide-Range -3",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -235096,7 +235096,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Rec Speed -3",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -235376,7 +235376,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -236167,7 +236167,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -236727,7 +236727,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "4"
@@ -237028,7 +237028,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -238211,7 +238211,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "SpeedSetup 8",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -238491,7 +238491,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Sleep 4",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -238540,7 +238540,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "LastingPwr 6",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -238645,7 +238645,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -239114,7 +239114,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Dungmaster 3",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -240549,7 +240549,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -240598,7 +240598,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "4"
@@ -241417,7 +241417,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Psychic -6",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -242159,7 +242159,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -242544,7 +242544,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Water Res -3",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -242971,7 +242971,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Mud/Snow 1",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -243188,7 +243188,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "ThunderRes -9",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -243741,7 +243741,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -244119,7 +244119,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Tremor Res -7",
     "Charm Slot": "1",
     "Table No.": "4"
@@ -244525,7 +244525,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Clust S+ -5",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -245057,7 +245057,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -245547,7 +245547,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "4"
@@ -245568,7 +245568,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Status -4",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -245701,7 +245701,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Rec Speed 4",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -247003,7 +247003,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Gluttony 4",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -247619,7 +247619,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -247682,7 +247682,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -248004,7 +248004,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Psychic -7",
     "Charm Slot": "1",
     "Table No.": "4"
@@ -248060,7 +248060,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Sense -7",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -248711,14 +248711,14 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Slice S+ -7",
     "Charm Slot": "0",
     "Table No.": "4"
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "LastingPwr -4",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -249026,7 +249026,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Maestro 4",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -249145,7 +249145,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Poison C+ 8",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -250454,7 +250454,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Mud/Snow 7",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -250769,7 +250769,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "C. Range C+ 10",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -252141,7 +252141,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -252519,7 +252519,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Stun -3",
     "Charm Slot": "1",
     "Table No.": "4"
@@ -252610,7 +252610,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -252932,7 +252932,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Anti-Theft 9",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -253093,7 +253093,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -253121,7 +253121,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "4"
@@ -253184,7 +253184,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Crag S+ -6",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -253366,7 +253366,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Antiseptic 2",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -255830,7 +255830,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Mud/Snow 1",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -256985,7 +256985,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -257594,7 +257594,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Sleep -1",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -257629,7 +257629,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -257790,7 +257790,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Pellet S+ 6",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -258707,7 +258707,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "4"
@@ -258742,7 +258742,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Pellet S+ 2",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -258952,7 +258952,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -259680,7 +259680,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -259792,7 +259792,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Gathering -5",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -259820,7 +259820,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "LastingPwr -4",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -260002,7 +260002,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -260023,7 +260023,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Artillery -3",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -260422,7 +260422,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "4"
@@ -260583,7 +260583,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Antiseptic 2",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -260625,7 +260625,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -261661,7 +261661,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Hunger -5",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -262102,7 +262102,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Normal S+ -1",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -262179,7 +262179,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Fire Res 9",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -262312,7 +262312,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "4"
@@ -262382,7 +262382,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Sense 8",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -262648,7 +262648,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Transportr 9",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -262760,7 +262760,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -263201,7 +263201,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Paralysis 4",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -263663,7 +263663,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Anti-Theft -9",
     "Charm Slot": "1",
     "Table No.": "4"
@@ -264013,7 +264013,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Attack -7",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -264440,14 +264440,14 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Rec Speed 2",
     "Charm Slot": "1",
     "Table No.": "4"
@@ -264643,7 +264643,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "ThunderRes 8",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -264979,7 +264979,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -265014,7 +265014,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -265330,7 +265330,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Dragon Atk 7",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -266071,7 +266071,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Rec Level 3",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -266092,7 +266092,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Attack 5",
     "Charm Slot": "1",
     "Table No.": "4"
@@ -266498,7 +266498,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Evasion -2",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -266589,7 +266589,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Tranquilzr -1",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -266652,7 +266652,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Sheathing -3",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -266939,7 +266939,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -267072,7 +267072,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Water Res 5",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -267283,7 +267283,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Pellet Up 4",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -267654,7 +267654,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Eating 2",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -267779,7 +267779,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Handicraft -1",
     "Charm Slot": "1",
     "Table No.": "4"
@@ -267878,7 +267878,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "KO 4",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -268136,14 +268136,14 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "4"
@@ -269025,7 +269025,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -269235,7 +269235,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "4"
@@ -270026,7 +270026,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -270257,7 +270257,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Stun 11",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -270341,7 +270341,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Destroyer -3",
     "Charm Slot": "1",
     "Table No.": "4"
@@ -270418,7 +270418,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -270530,7 +270530,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -270621,7 +270621,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -270733,7 +270733,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Maestro 10",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -270909,7 +270909,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Guard 3",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -270950,7 +270950,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Carving 2",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -271034,7 +271034,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -271084,7 +271084,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "ThundrAtk 6",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -271223,14 +271223,14 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Water Res 13",
     "Charm Slot": "0",
     "Table No.": "4"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Gloves Off 2",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -271293,7 +271293,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Wide-Range 3",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -271433,7 +271433,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Dragon Atk -4",
     "Charm Slot": "2",
     "Table No.": "4"
@@ -271469,7 +271469,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Crit Draw 5",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -271497,7 +271497,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Destroyer 1",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -271650,7 +271650,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Ice Res 4",
     "Charm Slot": "2",
     "Table No.": "4"
@@ -271728,7 +271728,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Hearing 4",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -271798,7 +271798,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Potential 3",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -271839,7 +271839,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Water Atk -10",
     "Charm Slot": "1",
     "Table No.": "4"
@@ -271860,7 +271860,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Attack -3",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -271923,7 +271923,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Fate 2",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -272014,7 +272014,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -272056,7 +272056,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -272456,7 +272456,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Handicraft 3",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -272497,7 +272497,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Fire Res 4",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -272708,7 +272708,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "PunishDraw 3",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -273134,7 +273134,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Eating 1",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -273176,7 +273176,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "4"
@@ -273764,7 +273764,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Carving -1",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -273876,7 +273876,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Protection 8",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -274290,7 +274290,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fate 2",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -274345,7 +274345,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Rec Level -1",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -274422,7 +274422,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Rec Level -3",
     "Charm Slot": "1",
     "Table No.": "4"
@@ -274555,7 +274555,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -274647,7 +274647,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Guard Up 4",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "2",
     "Table No.": "4"
   },
@@ -275059,7 +275059,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -275214,7 +275214,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fate 3",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -275241,7 +275241,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -275290,7 +275290,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "KO 1",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -275956,7 +275956,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Tenderizer 1",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -276201,7 +276201,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Crit Draw 2",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "2",
     "Table No.": "4"
   },
@@ -276333,7 +276333,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Sheathing -8",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -276375,7 +276375,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Stam Drain -1",
     "Charm Slot": "2",
     "Table No.": "4"
@@ -276453,7 +276453,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Protection 6",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -276481,7 +276481,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "FastCharge 1",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "2",
     "Table No.": "4"
   },
@@ -276872,7 +276872,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Status -6",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -277110,7 +277110,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Hunger 5",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -277495,7 +277495,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Hunger 5",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -277740,7 +277740,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -277845,7 +277845,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Blight Res -3",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -278175,7 +278175,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stamina 5",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -278272,7 +278272,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "PunishDraw -1",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -278314,7 +278314,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -278370,7 +278370,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -278686,7 +278686,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Rapid Fire 3",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -278811,7 +278811,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "4"
@@ -278937,7 +278937,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Tenderizer 2",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -279238,7 +279238,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -279385,7 +279385,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "4"
@@ -279652,7 +279652,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Status 2",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -279889,7 +279889,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Expert -3",
     "Charm Slot": "2",
     "Table No.": "4"
@@ -280716,7 +280716,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Crit Draw 1",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -281149,7 +281149,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "ThunderRes 5",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -281443,7 +281443,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "4"
@@ -281569,7 +281569,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "4"
@@ -282108,7 +282108,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "4"
@@ -282374,7 +282374,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -282430,7 +282430,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Hunger 7",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -282535,7 +282535,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Eating -2",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -282836,7 +282836,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Protection -7",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -283200,7 +283200,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Recoil -1",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -283284,7 +283284,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Carving -2",
     "Charm Slot": "3",
     "Table No.": "4"
@@ -284173,7 +284173,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -284230,7 +284230,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Status 6",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -284327,7 +284327,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Recoil -3",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -284439,7 +284439,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Fencing 1",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -284726,7 +284726,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Gloves Off -2",
     "Charm Slot": "1",
     "Table No.": "4"
@@ -285034,7 +285034,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Ice Atk -10",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -285076,7 +285076,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Normal Up 2",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -285223,7 +285223,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -285357,7 +285357,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Evade Dist 3",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -285552,7 +285552,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Rec Speed -7",
     "Charm Slot": "1",
     "Table No.": "4"
@@ -285602,7 +285602,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Ice Atk 3",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -285811,7 +285811,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Tranquilzr 2",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -286028,7 +286028,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "PunishDraw 3",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -286133,7 +286133,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Pellet Up 2",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -286204,7 +286204,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fire Atk 5",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -286406,7 +286406,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Eating -1",
     "Charm Slot": "1",
     "Table No.": "4"
@@ -286420,7 +286420,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "4"
@@ -286651,7 +286651,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Guard Up -3",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -286792,7 +286792,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Normal Up 2",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "2",
     "Table No.": "4"
   },
@@ -286819,7 +286819,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Sharpness 2",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -286882,7 +286882,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -287456,7 +287456,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Dragon Atk -10",
     "Charm Slot": "1",
     "Table No.": "4"
@@ -287639,7 +287639,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Eating 3",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -287666,14 +287666,14 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -287925,7 +287925,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Sharpness 3",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -287946,7 +287946,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Fencing 3",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -287975,7 +287975,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Blight Res 2",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -288016,7 +288016,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Dragon Atk 6",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -288324,7 +288324,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "3",
     "Table No.": "4"
@@ -288415,7 +288415,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Tenderizer 2",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -288464,7 +288464,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Attack 6",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -288562,7 +288562,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "4"
@@ -288626,7 +288626,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stam Drain 1",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -288815,7 +288815,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Wind Res 3",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -288934,7 +288934,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Protection 1",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -288975,7 +288975,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Rapid Fire 2",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -289045,7 +289045,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -289227,7 +289227,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Tenderizer -3",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -289347,7 +289347,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Blight Res 5",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "1",
     "Table No.": "4"
   },
@@ -289409,7 +289409,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "KO 4",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -289766,7 +289766,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Defense 10",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -289858,7 +289858,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Normal Up 5",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -289899,7 +289899,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Stam Drain 3",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -290075,7 +290075,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Carving 5",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -290131,7 +290131,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Hearing 5",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -290193,8 +290193,8 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
-    "Skill 2": "Reload Speed 3",
+    "Skill 1": "Reload Spd 6",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -290410,7 +290410,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "ThunderRes 4",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -290648,7 +290648,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Potential 1",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -290963,7 +290963,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Rec Speed 11",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -291208,7 +291208,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "FastCharge -3",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -291272,7 +291272,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "ElementAtk 5",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -291923,7 +291923,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Eating 2",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "2",
     "Table No.": "4"
   },
@@ -291971,7 +291971,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Evade Dist -2",
     "Charm Slot": "1",
     "Table No.": "4"
@@ -292266,7 +292266,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fate 4",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -292657,7 +292657,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Fire Res 4",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -292755,7 +292755,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Attack 9",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -292861,7 +292861,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Rec Level 5",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -292945,7 +292945,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Guard Up 6",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -293294,7 +293294,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Pierce Up 1",
     "Charm Slot": "1",
     "Table No.": "4"
@@ -293357,7 +293357,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Fire Atk -8",
     "Charm Slot": "2",
     "Table No.": "4"
@@ -293645,7 +293645,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stamina 3",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -294022,7 +294022,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Sharpener 8",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -294240,7 +294240,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Normal Up 5",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -294295,7 +294295,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Water Res 9",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -294555,7 +294555,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stam Drain 3",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -295548,7 +295548,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Sharpness 3",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -295696,7 +295696,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "ElementAtk 5",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -296087,7 +296087,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Tenderizer -1",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -296353,7 +296353,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Stam Drain 1",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -296424,7 +296424,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Carving 2",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -296465,7 +296465,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "4"
@@ -296801,7 +296801,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "ThunderRes -9",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -296864,7 +296864,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Recoil -1",
     "Charm Slot": "1",
     "Table No.": "4"
@@ -296878,7 +296878,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "3",
     "Table No.": "4"
@@ -296956,7 +296956,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Eating 5",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -297186,7 +297186,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "4"
@@ -297257,7 +297257,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Sharpness 2",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -297270,7 +297270,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Fate -1",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -297529,14 +297529,14 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "KO 4",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -297711,7 +297711,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Crit Draw -2",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -297809,7 +297809,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "3",
     "Table No.": "4"
@@ -298048,7 +298048,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Constitutn 1",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -298159,7 +298159,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "4"
@@ -298251,7 +298251,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Potential 6",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -298306,7 +298306,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Evade Dist 3",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -298397,7 +298397,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -298873,7 +298873,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "4"
@@ -298951,7 +298951,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Normal Up 2",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "1",
     "Table No.": "4"
   },
@@ -299112,13 +299112,13 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Rapid Fire 4",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "4"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Attack 6",
     "Charm Slot": "1",
     "Table No.": "4"
@@ -299426,7 +299426,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -299790,7 +299790,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "PunishDraw 1",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -300231,7 +300231,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Wind Res -9",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -300483,7 +300483,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -300617,7 +300617,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Constitutn 2",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -300925,7 +300925,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Hearing 3",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "1",
     "Table No.": "4"
   },
@@ -301666,7 +301666,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -301701,7 +301701,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Gloves Off 4",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -301820,7 +301820,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Maestro -10",
     "Charm Slot": "0",
     "Table No.": "4"
@@ -301926,7 +301926,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Water Atk 4",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -302353,7 +302353,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Recoil 2",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "4"
   },
@@ -303087,7 +303087,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -303388,7 +303388,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Poison C+ 4",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -303486,7 +303486,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Cold Res 7",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -303710,7 +303710,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -304809,7 +304809,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Mud/Snow 7",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -305131,7 +305131,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Antiseptic -9",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -305243,7 +305243,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Slice S+ 9",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -305376,7 +305376,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Water Res 2",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -306090,7 +306090,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Bomb Boost 2",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -306146,7 +306146,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Psychic 9",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -306559,14 +306559,14 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Bomb Boost 5",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -306853,7 +306853,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -307196,7 +307196,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Dragon Res 5",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -307371,7 +307371,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Dragon Res 7",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -307595,7 +307595,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Whim -3",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -308148,7 +308148,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Spd Gather 1",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -308995,7 +308995,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Maestro -2",
     "Charm Slot": "1",
     "Table No.": "5"
@@ -309499,14 +309499,14 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -309653,7 +309653,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -310486,7 +310486,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Para C+ 5",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -310570,7 +310570,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Fire Res -8",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -311228,7 +311228,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Slice S+ -7",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -312586,7 +312586,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -313160,7 +313160,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "5"
@@ -313258,7 +313258,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -313349,7 +313349,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -314476,7 +314476,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Gathering -6",
     "Charm Slot": "1",
     "Table No.": "5"
@@ -314798,7 +314798,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Perception -6",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -315666,7 +315666,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -315687,7 +315687,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -315715,7 +315715,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -315848,7 +315848,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Psychic 4",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -315883,7 +315883,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -316961,7 +316961,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Ice Res 5",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -316989,7 +316989,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "5"
@@ -317185,7 +317185,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -317255,7 +317255,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -317269,7 +317269,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "5"
@@ -317493,7 +317493,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -317703,7 +317703,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "SpeedSetup 9",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -317948,7 +317948,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Dungmaster 7",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -317969,7 +317969,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Status 3",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -318158,7 +318158,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -318823,7 +318823,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Mud/Snow 5",
     "Charm Slot": "1",
     "Table No.": "5"
@@ -319033,7 +319033,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Ranger -7",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -319418,7 +319418,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Attack -4",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -319502,7 +319502,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -319621,7 +319621,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Power C+ -9",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -321273,7 +321273,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Heat Res 8",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -321875,7 +321875,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -322267,7 +322267,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Crag S+ 8",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -323520,7 +323520,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -323751,7 +323751,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Whim 2",
     "Charm Slot": "1",
     "Table No.": "5"
@@ -324024,7 +324024,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Ice Res -8",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -324129,7 +324129,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Combo Rate 6",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -324759,7 +324759,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -325095,7 +325095,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -325501,7 +325501,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -325578,7 +325578,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Rec Speed 1",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -325599,7 +325599,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -325956,7 +325956,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Slice S+ -10",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -326327,7 +326327,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "5"
@@ -326719,7 +326719,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Whim 13",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -326831,7 +326831,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -326971,7 +326971,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Antiseptic 7",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -327615,7 +327615,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Attack 2",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -328217,7 +328217,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "C. Range C+ -5",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -328434,7 +328434,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Para C+ 8",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -329337,7 +329337,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Sleep 4",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -329953,7 +329953,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Combo Rate -7",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -330268,7 +330268,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -330345,7 +330345,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -330520,7 +330520,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "5"
@@ -331311,7 +331311,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Poison C+ 3",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -331724,7 +331724,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "5"
@@ -331878,7 +331878,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Ranger 7",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -332256,7 +332256,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Defense -2",
     "Charm Slot": "1",
     "Table No.": "5"
@@ -332368,7 +332368,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Hunger 4",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -332620,7 +332620,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Clust S+ -1",
     "Charm Slot": "1",
     "Table No.": "5"
@@ -332865,7 +332865,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "5"
@@ -332963,7 +332963,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Psychic -1",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -333600,7 +333600,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Gluttony -1",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -333824,7 +333824,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Mud/Snow -1",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -334762,7 +334762,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Perception -1",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -335434,7 +335434,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Paralysis -4",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -335497,7 +335497,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "SpeedSetup 10",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -337233,7 +337233,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Whim -4",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -337415,7 +337415,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Poison 2",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -337807,7 +337807,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -338269,7 +338269,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "5"
@@ -338402,7 +338402,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Slice S+ 2",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -339214,7 +339214,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Ranger -9",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -339767,7 +339767,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -339830,7 +339830,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Pellet S+ 1",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -340096,7 +340096,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Combo Rate -5",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -340166,7 +340166,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Spd Gather -10",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -340292,7 +340292,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -340418,15 +340418,15 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Carving 3",
     "Charm Slot": "0",
     "Table No.": "5"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
-    "Skill 2": "Reload Speed -3",
+    "Skill 1": "Reload Spd 2",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "2",
     "Table No.": "5"
   },
@@ -340930,7 +340930,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Potential 4",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "1",
     "Table No.": "5"
   },
@@ -341419,7 +341419,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Fate 2",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -341573,7 +341573,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Stamina -1",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -341615,7 +341615,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Rec Level -3",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -342105,7 +342105,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Health 8",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -342133,7 +342133,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "5"
@@ -342330,7 +342330,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Tenderizer 3",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "5"
   },
@@ -342378,7 +342378,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Guard Up 3",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -342553,7 +342553,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -342567,7 +342567,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Guard 3",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -342630,7 +342630,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "5"
@@ -343359,7 +343359,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Tenderizer 4",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "5"
   },
@@ -343463,7 +343463,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "5"
@@ -343484,7 +343484,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Normal Up 3",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -343582,7 +343582,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -343610,7 +343610,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Water Res 11",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -343932,7 +343932,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Hearing -2",
     "Charm Slot": "1",
     "Table No.": "5"
@@ -344044,7 +344044,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -344527,7 +344527,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -344926,7 +344926,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "5"
@@ -345101,7 +345101,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -345213,7 +345213,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Stamina 3",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -345339,7 +345339,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -345641,7 +345641,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Rapid Fire 5",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "5"
   },
@@ -345787,7 +345787,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -345822,7 +345822,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Rapid Fire -1",
     "Charm Slot": "1",
     "Table No.": "5"
@@ -346075,7 +346075,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stam Recov 4",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "5"
   },
@@ -346137,7 +346137,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Water Atk 9",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -346873,7 +346873,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Crit Draw 1",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "2",
     "Table No.": "5"
   },
@@ -347376,7 +347376,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Blight Res 3",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -347551,7 +347551,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "3",
     "Table No.": "5"
@@ -347572,7 +347572,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Tenderizer 1",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -347593,7 +347593,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Pellet Up -2",
     "Charm Slot": "1",
     "Table No.": "5"
@@ -348139,7 +348139,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Protection -1",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -348476,7 +348476,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Potential 3",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "5"
   },
@@ -348931,7 +348931,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Sheathing 1",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "5"
   },
@@ -349014,7 +349014,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Status -8",
     "Charm Slot": "1",
     "Table No.": "5"
@@ -349119,7 +349119,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Handicraft 3",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -349386,7 +349386,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "FastCharge 5",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "5"
   },
@@ -349546,7 +349546,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Protection -7",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -349623,7 +349623,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "5"
@@ -349729,7 +349729,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Potential 2",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "5"
   },
@@ -350050,7 +350050,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Fencing 1",
     "Charm Slot": "2",
     "Table No.": "5"
@@ -350065,7 +350065,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fate 5",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "5"
   },
@@ -350204,7 +350204,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Sharpener -4",
     "Charm Slot": "1",
     "Table No.": "5"
@@ -350386,7 +350386,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -350716,7 +350716,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Rapid Fire 5",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "5"
   },
@@ -351100,7 +351100,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Dragon Atk 5",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -351303,7 +351303,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Sharpness 1",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -351450,7 +351450,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "5"
@@ -351912,14 +351912,14 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "5"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Water Res -5",
     "Charm Slot": "1",
     "Table No.": "5"
@@ -352388,7 +352388,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "FastCharge 3",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -352536,7 +352536,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Water Atk 1",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "1",
     "Table No.": "5"
   },
@@ -353053,7 +353053,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Sheathing -5",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -353131,7 +353131,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "FastCharge 2",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "5"
   },
@@ -353313,7 +353313,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fire Atk 1",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "1",
     "Table No.": "5"
   },
@@ -353410,7 +353410,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -353585,7 +353585,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Wide-Range -3",
     "Charm Slot": "3",
     "Table No.": "5"
@@ -354265,7 +354265,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Evasion 1",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "5"
   },
@@ -354398,7 +354398,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Wind Res 2",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "5"
   },
@@ -354447,7 +354447,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Status 6",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "5"
   },
@@ -354579,7 +354579,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "KO 2",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -354614,7 +354614,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Water Res 6",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -354775,7 +354775,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Expert -3",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -355055,7 +355055,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "5"
@@ -355119,7 +355119,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Tenderizer 4",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "5"
   },
@@ -355426,7 +355426,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Attack 6",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -355518,7 +355518,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Water Atk 2",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "5"
   },
@@ -356021,7 +356021,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Loading -3",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -356049,7 +356049,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -356099,7 +356099,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Blight Res 3",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "5"
   },
@@ -356854,7 +356854,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Hearing 3",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -357134,7 +357134,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Expert -5",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -357275,7 +357275,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Hearing 3",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "5"
   },
@@ -357415,7 +357415,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Sharpness 4",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "5"
   },
@@ -357841,7 +357841,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Status 1",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -357890,7 +357890,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "5"
@@ -357919,7 +357919,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Rec Level 4",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "5"
   },
@@ -357995,14 +357995,14 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Ice Atk -8",
     "Charm Slot": "0",
     "Table No.": "5"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "5"
@@ -358072,7 +358072,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Health 2",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -358191,7 +358191,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -358429,7 +358429,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "5"
@@ -358611,7 +358611,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Wind Res -10",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -358842,7 +358842,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Dragon Atk -1",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -359262,7 +359262,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "5"
@@ -359452,7 +359452,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Protection 2",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "2",
     "Table No.": "5"
   },
@@ -359535,7 +359535,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -359549,7 +359549,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Sharpener -9",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -360068,7 +360068,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Guard Up 3",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "5"
   },
@@ -360123,7 +360123,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Tenderizer -3",
     "Charm Slot": "1",
     "Table No.": "5"
@@ -360852,7 +360852,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Loading 2",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "1",
     "Table No.": "5"
   },
@@ -360928,7 +360928,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Attack 5",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -361530,7 +361530,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Bomb Boost -2",
     "Charm Slot": "1",
     "Table No.": "5"
@@ -361957,7 +361957,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Handicraft -3",
     "Charm Slot": "2",
     "Table No.": "5"
@@ -362097,7 +362097,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Ice Res -3",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -362475,7 +362475,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Sharpener -9",
     "Charm Slot": "2",
     "Table No.": "5"
@@ -362517,7 +362517,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Destroyer 1",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -362629,7 +362629,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Dragon Res -7",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -363140,7 +363140,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Stam Drain 1",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -363176,7 +363176,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Handicraft 2",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "5"
   },
@@ -363323,7 +363323,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Crit Draw 5",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "5"
   },
@@ -363708,7 +363708,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "KO 4",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "5"
   },
@@ -363813,7 +363813,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Gloves Off 4",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "5"
   },
@@ -363966,7 +363966,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Carving -1",
     "Charm Slot": "2",
     "Table No.": "5"
@@ -364316,7 +364316,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -364758,7 +364758,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Recoil 5",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "5"
   },
@@ -364947,7 +364947,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stam Drain 1",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "1",
     "Table No.": "5"
   },
@@ -365597,7 +365597,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "5"
@@ -365975,7 +365975,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Crit Draw -1",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -366039,7 +366039,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Blight Res 2",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "5"
   },
@@ -366052,7 +366052,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "5"
@@ -366465,7 +366465,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "5"
@@ -366843,7 +366843,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -367068,7 +367068,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "ElementAtk 5",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "5"
   },
@@ -367214,7 +367214,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -367396,7 +367396,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -367669,7 +367669,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "ThundrAtk 9",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -367747,7 +367747,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Sheathing 6",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "1",
     "Table No.": "5"
   },
@@ -368838,7 +368838,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "ElementAtk 1",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -368880,7 +368880,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Fencing -2",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -369322,7 +369322,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fate 3",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "5"
   },
@@ -369804,7 +369804,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Rapid Fire -3",
     "Charm Slot": "2",
     "Table No.": "5"
@@ -370057,7 +370057,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "FastCharge 4",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "2",
     "Table No.": "5"
   },
@@ -370070,7 +370070,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -370084,7 +370084,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Stam Recov 1",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -370301,7 +370301,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Blight Res -1",
     "Charm Slot": "3",
     "Table No.": "5"
@@ -370932,7 +370932,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Blight Res 5",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "5"
   },
@@ -371099,7 +371099,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -371344,7 +371344,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -371401,7 +371401,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Guard 2",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "5"
   },
@@ -371582,7 +371582,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Carving 1",
     "Charm Slot": "2",
     "Table No.": "5"
@@ -371709,7 +371709,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Gloves Off 2",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "5"
   },
@@ -372471,7 +372471,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "ElementAtk 3",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -372597,7 +372597,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Expert 5",
     "Charm Slot": "1",
     "Table No.": "5"
@@ -372660,7 +372660,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Status -3",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -373157,7 +373157,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -373431,13 +373431,13 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stamina 5",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "5"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Pierce Up -1",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -373745,7 +373745,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -373990,7 +373990,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -374074,7 +374074,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -375411,7 +375411,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -375551,7 +375551,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -375845,7 +375845,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "5"
@@ -376209,7 +376209,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Fate 3",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -376398,7 +376398,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Gloves Off 4",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -376552,7 +376552,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -376783,7 +376783,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "ThunderRes -5",
     "Charm Slot": "2",
     "Table No.": "5"
@@ -376923,7 +376923,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -376937,7 +376937,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Fencing -1",
     "Charm Slot": "0",
     "Table No.": "5"
@@ -377995,7 +377995,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "ThundrAtk 7",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "5"
   },
@@ -378344,7 +378344,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Defense 4",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -379968,7 +379968,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Maestro -6",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -380192,7 +380192,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Precision 5",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -380983,7 +380983,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Expert -4",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -381207,7 +381207,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Ranger 2",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -381627,7 +381627,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Combo Rate 7",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -381781,7 +381781,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Normal S+ 4",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -381907,7 +381907,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -382474,7 +382474,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Heat Res -3",
     "Charm Slot": "1",
     "Table No.": "6"
@@ -382628,7 +382628,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Cold Res -10",
     "Charm Slot": "1",
     "Table No.": "6"
@@ -382908,7 +382908,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Whim 6",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -383020,7 +383020,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -384063,7 +384063,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "6"
@@ -384560,7 +384560,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Ranger -4",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -384805,7 +384805,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Poison C+ -4",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -385323,7 +385323,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Anti-Theft -1",
     "Charm Slot": "1",
     "Table No.": "6"
@@ -385547,7 +385547,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Power C+ 10",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -385750,7 +385750,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Antiseptic 3",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -385771,7 +385771,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Normal S+ 3",
     "Charm Slot": "2",
     "Table No.": "6"
@@ -386569,7 +386569,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Water Res -1",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -386583,7 +386583,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "ThunderRes -1",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -386940,7 +386940,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Expert 4",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -387451,7 +387451,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "SpeedSetup -7",
     "Charm Slot": "1",
     "Table No.": "6"
@@ -387626,7 +387626,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Transportr -2",
     "Charm Slot": "1",
     "Table No.": "6"
@@ -387752,7 +387752,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -388158,7 +388158,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "ThunderRes -7",
     "Charm Slot": "2",
     "Table No.": "6"
@@ -388221,7 +388221,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -389173,7 +389173,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Poison 7",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -389369,7 +389369,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Gluttony -5",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -389509,7 +389509,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Anti-Theft 4",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -389964,7 +389964,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -390307,7 +390307,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -390384,7 +390384,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Dragon Res 7",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -390839,7 +390839,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Status -1",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -390874,7 +390874,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Artillery -7",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -390965,7 +390965,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Para C+ -2",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -391658,7 +391658,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "LastingPwr 1",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -391672,7 +391672,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "6"
@@ -391714,7 +391714,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Attack -2",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -391952,7 +391952,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Cold Res -7",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -392477,7 +392477,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Hunger 6",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -392848,7 +392848,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -393058,7 +393058,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Transportr 2",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -393177,7 +393177,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -393268,7 +393268,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -394472,7 +394472,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -394675,7 +394675,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Precision 4",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -395165,7 +395165,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "6"
@@ -396019,7 +396019,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -396138,7 +396138,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Dragon Res -1",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -396215,7 +396215,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -396257,7 +396257,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Antiseptic 6",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -396530,7 +396530,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Combo Plus 2",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -396901,7 +396901,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -397223,7 +397223,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Pellet S+ 3",
     "Charm Slot": "1",
     "Table No.": "6"
@@ -398763,7 +398763,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "ThunderRes 10",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -398819,7 +398819,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -399596,7 +399596,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -399820,7 +399820,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -399911,7 +399911,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Pierce S+ -4",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -399932,7 +399932,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -400009,7 +400009,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -400156,7 +400156,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -400282,7 +400282,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Rec Speed 2",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -400457,7 +400457,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Exhaust C+ 2",
     "Charm Slot": "2",
     "Table No.": "6"
@@ -401654,7 +401654,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -401878,7 +401878,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Artillery -2",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -402102,7 +402102,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Dungmaster -6",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -402725,7 +402725,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -402921,7 +402921,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Gathering -9",
     "Charm Slot": "1",
     "Table No.": "6"
@@ -403586,7 +403586,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -403719,7 +403719,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Wide-Range 3",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -403824,7 +403824,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Bomb Boost 1",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -404174,7 +404174,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -404391,7 +404391,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Maestro 5",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -404678,7 +404678,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Tremor Res -6",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -405049,7 +405049,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "6"
@@ -405336,7 +405336,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Gluttony -9",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -406029,7 +406029,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Cold Res 5",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -406799,7 +406799,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Sleep C+ 3",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -407128,7 +407128,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Dungmaster 7",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -407240,7 +407240,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -408514,7 +408514,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Poison C+ 6",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -408780,7 +408780,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Mud/Snow -2",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -408899,7 +408899,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Maestro -1",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -409417,7 +409417,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Heat Res -10",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -409648,7 +409648,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -410705,7 +410705,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -410915,7 +410915,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -411188,7 +411188,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -411944,7 +411944,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Heat Res 4",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -412168,7 +412168,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Health -3",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -412287,7 +412287,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -412469,7 +412469,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -412497,7 +412497,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Water Res 9",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -412910,7 +412910,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Spd Gather 8",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -413113,7 +413113,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "6"
@@ -413512,7 +413512,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -413820,7 +413820,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -414471,7 +414471,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "6"
@@ -415388,7 +415388,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -415878,7 +415878,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -416383,7 +416383,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fencing 1",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -416543,7 +416543,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Defense 6",
     "Charm Slot": "2",
     "Table No.": "6"
@@ -416753,7 +416753,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "6"
@@ -416824,7 +416824,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Rec Level 3",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -417012,7 +417012,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -417082,7 +417082,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Destroyer 3",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -417166,7 +417166,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "FastCharge -2",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -417334,7 +417334,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Sheathing -3",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -417789,7 +417789,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Crit Draw 1",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -417873,7 +417873,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Tranquilzr 1",
     "Charm Slot": "2",
     "Table No.": "6"
@@ -417999,7 +417999,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "6"
@@ -418076,7 +418076,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Rec Speed 11",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -418090,7 +418090,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Rec Speed -7",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -418272,8 +418272,8 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
-    "Skill 2": "Reload Speed -3",
+    "Skill 1": "Reload Spd 2",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -418356,7 +418356,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Tenderizer -1",
     "Charm Slot": "1",
     "Table No.": "6"
@@ -418385,7 +418385,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Sharpness 2",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -418440,7 +418440,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "3",
     "Table No.": "6"
@@ -418475,7 +418475,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Expert 2",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -419105,7 +419105,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Protection -5",
     "Charm Slot": "1",
     "Table No.": "6"
@@ -419211,7 +419211,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stam Drain 5",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -420128,7 +420128,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Gloves Off 6",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -420211,7 +420211,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Fencing 3",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -420673,7 +420673,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Fire Atk 4",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -420841,7 +420841,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Fire Res -9",
     "Charm Slot": "3",
     "Table No.": "6"
@@ -421037,7 +421037,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Sharpness 3",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -421240,7 +421240,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Potential -1",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -421366,7 +421366,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Dragon Atk 3",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -421639,7 +421639,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Guard 1",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -421689,7 +421689,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Blight Res 5",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -421709,7 +421709,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Handicraft -2",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -421723,7 +421723,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Carving 3",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -422269,7 +422269,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Dragon Res 5",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -422612,7 +422612,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Ice Res 4",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -422654,7 +422654,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Crit Draw 3",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -422955,7 +422955,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -423039,7 +423039,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -423201,7 +423201,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Loading 1",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "1",
     "Table No.": "6"
   },
@@ -423445,7 +423445,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -423466,7 +423466,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Maestro -4",
     "Charm Slot": "1",
     "Table No.": "6"
@@ -423593,7 +423593,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stam Recov 4",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -424033,7 +424033,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Hearing 1",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -424138,7 +424138,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Psychic -4",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -424363,7 +424363,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Loading 1",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -424712,7 +424712,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -425315,7 +425315,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "ElementAtk 1",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -425672,7 +425672,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Carving 2",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -425860,14 +425860,14 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Potential -3",
     "Charm Slot": "0",
     "Table No.": "6"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "PunishDraw -3",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -425895,7 +425895,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Evasion 3",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -426043,7 +426043,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Water Atk 2",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -426161,7 +426161,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "6"
@@ -426973,7 +426973,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Expert 9",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -426994,7 +426994,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -427009,7 +427009,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Potential 5",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -427611,7 +427611,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Water Atk 1",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -427652,7 +427652,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Dragon Res -2",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -427806,7 +427806,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Water Atk -8",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -427911,7 +427911,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Recoil -3",
     "Charm Slot": "1",
     "Table No.": "6"
@@ -428283,7 +428283,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Water Atk 7",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -428450,7 +428450,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Fire Res -3",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -428534,7 +428534,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "6"
@@ -428857,7 +428857,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Crit Draw 4",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -429164,7 +429164,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Dragon Atk -10",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -429290,7 +429290,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Tranquilzr 3",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -429374,7 +429374,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "6"
@@ -429423,7 +429423,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Attack -1",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -429487,7 +429487,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "ElementAtk 1",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -429507,7 +429507,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Psychic 7",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -430060,7 +430060,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -430263,7 +430263,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Stam Recov 1",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -430480,7 +430480,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "PunishDraw 1",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -430628,7 +430628,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Crit Draw 5",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -430677,7 +430677,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Evade Dist 1",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -431076,7 +431076,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Loading 5",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -431194,7 +431194,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "6"
@@ -431286,7 +431286,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Tranquilzr 1",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -431495,7 +431495,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Protection -5",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -431698,7 +431698,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Crit Draw -3",
     "Charm Slot": "2",
     "Table No.": "6"
@@ -431733,7 +431733,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -431930,7 +431930,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stam Drain 6",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -431972,7 +431972,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stamina 1",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -432160,7 +432160,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -432272,7 +432272,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Stamina 1",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -432546,7 +432546,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "PunishDraw 3",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -432608,7 +432608,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Fire Atk -10",
     "Charm Slot": "1",
     "Table No.": "6"
@@ -432944,7 +432944,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -432986,7 +432986,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -433203,7 +433203,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Guard -1",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -433294,7 +433294,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -433323,7 +433323,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Tranquilzr 2",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -434044,7 +434044,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "FastCharge 5",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -434373,7 +434373,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Sheathing 5",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -434807,7 +434807,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Normal Up 4",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -435170,7 +435170,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -435338,7 +435338,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Fire Res 10",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -435471,7 +435471,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Status -9",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -435800,7 +435800,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Expert -8",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -435835,7 +435835,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Recoil 1",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -435884,7 +435884,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -436060,7 +436060,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Loading 3",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -436129,7 +436129,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "FastCharge 2",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -436291,7 +436291,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Recoil 2",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -436381,7 +436381,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Carving 1",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -436682,7 +436682,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Protection 4",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -436745,7 +436745,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Stam Recov 4",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -437222,7 +437222,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Evade Dist 2",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "1",
     "Table No.": "6"
   },
@@ -437277,7 +437277,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -437432,7 +437432,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Guard 1",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -437649,7 +437649,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Eating 3",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -437712,7 +437712,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Guard Up 4",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -438103,7 +438103,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -438201,7 +438201,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Recoil 3",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -438629,7 +438629,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Handicraft 1",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -438656,7 +438656,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -439125,7 +439125,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Fencing 2",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -439272,7 +439272,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Wind Res -1",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -439350,7 +439350,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Recoil 3",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -439587,7 +439587,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Expert 9",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -439896,7 +439896,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Water Atk 3",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "1",
     "Table No.": "6"
   },
@@ -440133,7 +440133,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Health -5",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -440371,7 +440371,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "6"
@@ -440533,7 +440533,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stam Drain 4",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -440757,7 +440757,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "ElementAtk 5",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -441113,7 +441113,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Handicraft 2",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -441365,8 +441365,8 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
-    "Skill 2": "Reload Speed -1",
+    "Skill 1": "Reload Spd 5",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -441863,7 +441863,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Tenderizer 4",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -441911,7 +441911,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Bomb Boost 4",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -442415,7 +442415,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -442738,7 +442738,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Protection 4",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -442864,7 +442864,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Protection 1",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -442898,7 +442898,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Dragon Res 8",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -443423,7 +443423,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Blight Res 1",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -443752,7 +443752,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Loading -1",
     "Charm Slot": "1",
     "Table No.": "6"
@@ -444327,7 +444327,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Sheathing 1",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "2",
     "Table No.": "6"
   },
@@ -444417,7 +444417,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "6"
@@ -444467,7 +444467,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Pierce Up 4",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -444509,7 +444509,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Wind Res 4",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -444725,7 +444725,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Tenderizer -1",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -445222,7 +445222,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -445264,7 +445264,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Stun -1",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -445412,7 +445412,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fate 5",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -445579,7 +445579,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "ThundrAtk -8",
     "Charm Slot": "1",
     "Table No.": "6"
@@ -445950,7 +445950,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -446202,7 +446202,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Carving -2",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -447008,14 +447008,14 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Recoil 1",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "6"
   },
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Ice Atk 6",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -447819,7 +447819,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -448106,7 +448106,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Attack -3",
     "Charm Slot": "3",
     "Table No.": "6"
@@ -448911,7 +448911,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Pierce Up 3",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -449044,7 +449044,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Ice Atk -1",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -449128,7 +449128,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "6"
@@ -449548,7 +449548,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Dragon Res -7",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -449891,7 +449891,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "ThunderRes 12",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -449940,7 +449940,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -450017,7 +450017,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "ElementAtk -3",
     "Charm Slot": "1",
     "Table No.": "6"
@@ -450108,7 +450108,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Expert -1",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -450276,7 +450276,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Pellet Up 2",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -450423,7 +450423,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Ice Res 6",
     "Charm Slot": "2",
     "Table No.": "6"
@@ -450444,7 +450444,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Psychic 1",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -450486,7 +450486,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Gloves Off -2",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -450662,7 +450662,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Pierce Up 5",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -450697,7 +450697,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Carving 3",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "1",
     "Table No.": "6"
   },
@@ -450718,7 +450718,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Carving 2",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "1",
     "Table No.": "6"
   },
@@ -450920,7 +450920,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Ice Atk -1",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -451270,7 +451270,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Hunger -10",
     "Charm Slot": "1",
     "Table No.": "6"
@@ -451459,7 +451459,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -451865,7 +451865,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Blight Res 2",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -451879,7 +451879,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Stamina 2",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -451991,7 +451991,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Bomb Boost -4",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -452082,7 +452082,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -452180,7 +452180,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Ice Res 1",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -452229,7 +452229,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "6"
@@ -452594,7 +452594,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Eating 1",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "1",
     "Table No.": "6"
   },
@@ -452755,7 +452755,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Pellet Up 2",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -453077,7 +453077,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Tranquilzr 2",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "6"
   },
@@ -453139,14 +453139,14 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -453279,7 +453279,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Wind Res 3",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -453321,7 +453321,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Water Res 4",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -453419,7 +453419,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Bomb Boost -4",
     "Charm Slot": "0",
     "Table No.": "6"
@@ -453629,7 +453629,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Gathering 8",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -454021,7 +454021,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -454672,7 +454672,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "C. Range C+ -3",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -454847,7 +454847,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Combo Plus -9",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -455057,7 +455057,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -455568,7 +455568,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Dragon Res 10",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -455932,7 +455932,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Water Res 5",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -456282,7 +456282,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -456408,14 +456408,14 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Sleep 5",
     "Charm Slot": "0",
     "Table No.": "7"
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Ranger -5",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -457647,7 +457647,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Power C+ 1",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -457731,7 +457731,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Bomb Boost 1",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -458298,7 +458298,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Combo Rate 2",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -458620,7 +458620,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Attack -3",
     "Charm Slot": "2",
     "Table No.": "7"
@@ -458914,7 +458914,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Tremor Res 1",
     "Charm Slot": "1",
     "Table No.": "7"
@@ -460195,7 +460195,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Defense 7",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -460552,7 +460552,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Power C+ 7",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -460923,7 +460923,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -461161,7 +461161,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -461329,7 +461329,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Pierce S+ -4",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -461931,7 +461931,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Ice Res -6",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -462498,7 +462498,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Gluttony 5",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -463058,7 +463058,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Paralysis 6",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -463226,7 +463226,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Expert -1",
     "Charm Slot": "1",
     "Table No.": "7"
@@ -463359,7 +463359,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -464773,7 +464773,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Psychic -4",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -465088,7 +465088,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Dragon Res 1",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -465438,7 +465438,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -466446,7 +466446,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -466474,7 +466474,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Sleep 6",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -466544,7 +466544,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -466740,7 +466740,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Fire Res 4",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -466901,7 +466901,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Power C+ 8",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -466964,7 +466964,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Anti-Theft -6",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -467272,7 +467272,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Mud/Snow -7",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -467664,7 +467664,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Power C+ 6",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -467776,7 +467776,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Fire Res -10",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -468924,7 +468924,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Spd Gather 10",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -469379,7 +469379,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Crag S+ 5",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -469862,7 +469862,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "C. Range C+ 8",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -470030,7 +470030,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Poison C+ -2",
     "Charm Slot": "1",
     "Table No.": "7"
@@ -470254,7 +470254,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Maestro -1",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -470527,7 +470527,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "C. Range C+ -4",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -471031,7 +471031,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Pierce S+ -4",
     "Charm Slot": "1",
     "Table No.": "7"
@@ -471465,7 +471465,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -471479,7 +471479,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -472886,7 +472886,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "7"
@@ -473201,7 +473201,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "ThunderRes -2",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -473516,7 +473516,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "7"
@@ -474279,7 +474279,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -475462,7 +475462,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "LastingPwr 3",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -475483,7 +475483,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Status 1",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -475868,14 +475868,14 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Normal S+ 7",
     "Charm Slot": "0",
     "Table No.": "7"
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "7"
@@ -476057,7 +476057,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "7"
@@ -476113,7 +476113,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -476442,7 +476442,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -476890,7 +476890,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Fire Res 5",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -478444,7 +478444,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -478521,7 +478521,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -478584,7 +478584,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -479109,7 +479109,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "C. Range C+ 2",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -479214,7 +479214,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -480397,7 +480397,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -481132,7 +481132,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -481356,7 +481356,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Sense -8",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -482721,7 +482721,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -483183,7 +483183,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Attack 5",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -483603,7 +483603,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Spd Gather 5",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -484240,7 +484240,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Exhaust C+ 10",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -484583,7 +484583,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Def Lock 5",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -484632,7 +484632,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -484667,7 +484667,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Mud/Snow -3",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -484835,7 +484835,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -485136,7 +485136,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Rec Speed -4",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -485248,7 +485248,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Bomb Boost -5",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -486515,7 +486515,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Wide-Range -9",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -486557,7 +486557,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -486571,7 +486571,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -486774,7 +486774,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Maestro -3",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -486788,7 +486788,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -486872,7 +486872,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -487194,7 +487194,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -487964,7 +487964,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Expert 1",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -488062,7 +488062,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Crag S+ 2",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -488111,7 +488111,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "7"
@@ -488174,7 +488174,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Exhaust C+ 10",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -488244,7 +488244,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -488370,7 +488370,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Fire Res 10",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -489497,7 +489497,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "ThunderRes -4",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -490099,7 +490099,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "ThunderRes -8",
     "Charm Slot": "2",
     "Table No.": "7"
@@ -490295,7 +490295,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -490365,7 +490365,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Ranger -3",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -490547,14 +490547,14 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Transportr -2",
     "Charm Slot": "0",
     "Table No.": "7"
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Sleep 3",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -490568,7 +490568,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -490967,7 +490967,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -491128,7 +491128,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Anti-Theft 8",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -491626,7 +491626,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Tenderizer 3",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -491660,7 +491660,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Hearing 3",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -491716,7 +491716,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Tranquilzr 2",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -491738,7 +491738,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Gloves Off 2",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -491828,7 +491828,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Recoil -3",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -491989,7 +491989,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -492039,7 +492039,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Protection 6",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -492059,7 +492059,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Tenderizer -1",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -492479,7 +492479,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -492543,7 +492543,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "KO 6",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -492605,7 +492605,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Wide-Range -6",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -492640,7 +492640,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Recoil 1",
     "Charm Slot": "1",
     "Table No.": "7"
@@ -492662,7 +492662,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Constitutn 6",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -492927,7 +492927,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Gloves Off 4",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -493285,7 +493285,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Pierce Up 4",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -493691,7 +493691,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Carving 1",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -493718,14 +493718,14 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "7"
@@ -494635,7 +494635,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Potential -3",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -494754,7 +494754,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "ElementAtk -1",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -494817,7 +494817,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Artillery 4",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -495216,7 +495216,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Expert -3",
     "Charm Slot": "1",
     "Table No.": "7"
@@ -495231,7 +495231,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Evasion 1",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -495756,7 +495756,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Destroyer 5",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -495819,7 +495819,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stamina 4",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -496644,7 +496644,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Ice Atk -10",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -497359,7 +497359,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Handicraft 4",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -497555,7 +497555,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "KO 6",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -497995,7 +497995,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Water Res 3",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -498276,7 +498276,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Status 4",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "1",
     "Table No.": "7"
   },
@@ -498548,7 +498548,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -498604,7 +498604,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Evade Dist 2",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -498758,7 +498758,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Crit Draw -2",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -498934,7 +498934,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "PunishDraw 3",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -499164,7 +499164,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Water Res -3",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -499213,14 +499213,14 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Sharpness 1",
     "Charm Slot": "2",
     "Table No.": "7"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Guard 1",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -499515,7 +499515,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Potential 1",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -499542,7 +499542,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Ice Atk -8",
     "Charm Slot": "1",
     "Table No.": "7"
@@ -499864,7 +499864,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Pellet Up 1",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -499885,7 +499885,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Tenderizer -3",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -500606,7 +500606,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "PunishDraw -1",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -500656,7 +500656,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Blight Res 4",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -500774,14 +500774,14 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Rec Level -3",
     "Charm Slot": "0",
     "Table No.": "7"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -500971,7 +500971,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Gloves Off 6",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -501103,7 +501103,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Hunger 10",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -501293,7 +501293,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Tranquilzr 4",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -501587,7 +501587,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Destroyer 4",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -501831,7 +501831,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -502146,7 +502146,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Health -7",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -502524,7 +502524,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Evade Dist -2",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -502713,7 +502713,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Potential 1",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -502727,7 +502727,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Tenderizer 1",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -503435,7 +503435,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Crit Draw 2",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -503666,7 +503666,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Hearing 1",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "1",
     "Table No.": "7"
   },
@@ -504464,7 +504464,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fencing 5",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -504569,7 +504569,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fencing 4",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -504603,7 +504603,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -504617,7 +504617,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Stam Drain 2",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -504681,7 +504681,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Potential 2",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "1",
     "Table No.": "7"
   },
@@ -504933,7 +504933,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Sharpness 3",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -505066,7 +505066,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Ice Atk 4",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "3",
     "Table No.": "7"
   },
@@ -505275,7 +505275,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Pellet Up 1",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -505401,14 +505401,14 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Protection 8",
     "Charm Slot": "0",
     "Table No.": "7"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Hunger 4",
     "Charm Slot": "2",
     "Table No.": "7"
@@ -505989,7 +505989,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Guard -1",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -506045,7 +506045,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -506066,7 +506066,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Defense -9",
     "Charm Slot": "1",
     "Table No.": "7"
@@ -506116,13 +506116,13 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Tranquilzr 1",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "7"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Sheathing -6",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -506325,7 +506325,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "7"
@@ -506710,7 +506710,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -507277,7 +507277,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Ice Res 1",
     "Charm Slot": "1",
     "Table No.": "7"
@@ -507361,7 +507361,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Fate -2",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -507480,14 +507480,14 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "7"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "KO -2",
     "Charm Slot": "3",
     "Table No.": "7"
@@ -507592,7 +507592,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Handicraft 2",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -507642,7 +507642,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "ThundrAtk 5",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -507663,7 +507663,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Potential 3",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -507865,7 +507865,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Health -10",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -508181,7 +508181,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Wind Res 1",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -508250,7 +508250,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Tranquilzr -2",
     "Charm Slot": "1",
     "Table No.": "7"
@@ -508307,14 +508307,14 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Status 5",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "7"
   },
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Dragon Atk 1",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "2",
     "Table No.": "7"
   },
@@ -508432,7 +508432,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Maestro 5",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -508601,7 +508601,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Dragon Atk 6",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -508635,7 +508635,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Evasion -1",
     "Charm Slot": "1",
     "Table No.": "7"
@@ -508649,7 +508649,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Pellet Up -2",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -508768,7 +508768,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Stamina -1",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -509293,7 +509293,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -509307,7 +509307,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Ice Res -5",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -509342,7 +509342,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -509503,7 +509503,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -509511,7 +509511,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Protection 1",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "1",
     "Table No.": "7"
   },
@@ -509622,7 +509622,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Sheathing -5",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -509916,7 +509916,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -510021,7 +510021,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Dragon Atk 6",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -510357,7 +510357,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "3",
     "Table No.": "7"
@@ -510547,7 +510547,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "KO 4",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -510609,7 +510609,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Blight Res -3",
     "Charm Slot": "2",
     "Table No.": "7"
@@ -510798,7 +510798,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Carving 1",
     "Charm Slot": "2",
     "Table No.": "7"
@@ -510813,7 +510813,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Rapid Fire 3",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -510826,7 +510826,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Ice Atk 6",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -511092,7 +511092,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "7"
@@ -511141,7 +511141,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Psychic -6",
     "Charm Slot": "1",
     "Table No.": "7"
@@ -511254,7 +511254,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Hearing 4",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "1",
     "Table No.": "7"
   },
@@ -511499,7 +511499,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stam Recov 5",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "1",
     "Table No.": "7"
   },
@@ -511953,7 +511953,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Guard -1",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -512072,7 +512072,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -512275,7 +512275,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -512415,7 +512415,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -512471,7 +512471,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Stam Drain -3",
     "Charm Slot": "2",
     "Table No.": "7"
@@ -512863,7 +512863,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Wind Res 1",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -513214,7 +513214,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Pierce Up 4",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -513339,7 +513339,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Evasion -1",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -513725,7 +513725,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stam Recov 5",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -514200,7 +514200,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -514508,7 +514508,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -514712,7 +514712,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Guard 2",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "1",
     "Table No.": "7"
   },
@@ -514788,7 +514788,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Blight Res -1",
     "Charm Slot": "1",
     "Table No.": "7"
@@ -514796,7 +514796,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stam Drain 4",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "1",
     "Table No.": "7"
   },
@@ -514893,7 +514893,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -514999,7 +514999,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fate 2",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -515201,7 +515201,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Normal Up 3",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -515334,7 +515334,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -515453,7 +515453,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Tenderizer -2",
     "Charm Slot": "1",
     "Table No.": "7"
@@ -515685,7 +515685,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "FastCharge 5",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -516062,7 +516062,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Artillery 8",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -516182,7 +516182,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Handicraft 1",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "3",
     "Table No.": "7"
   },
@@ -516448,7 +516448,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Carving 3",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -516671,7 +516671,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Rapid Fire 3",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -517014,7 +517014,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -517050,7 +517050,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Evade Dist 3",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -517280,7 +517280,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "7"
@@ -517883,7 +517883,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stamina 1",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -518337,7 +518337,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Dragon Res 12",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -518345,7 +518345,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Evasion 2",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -518484,7 +518484,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "7"
@@ -518519,7 +518519,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -518814,7 +518814,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Status 4",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -518876,7 +518876,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -518947,7 +518947,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Hearing 2",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "1",
     "Table No.": "7"
   },
@@ -519247,7 +519247,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Wide-Range 1",
     "Charm Slot": "1",
     "Table No.": "7"
@@ -519268,7 +519268,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Normal Up 2",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -519402,7 +519402,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stam Drain 2",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -519416,7 +519416,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Protection 3",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -519436,7 +519436,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "KO 4",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -519563,7 +519563,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Loading 3",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -519702,7 +519702,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "3",
     "Table No.": "7"
@@ -520178,7 +520178,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -520262,7 +520262,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -521151,7 +521151,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Expert 5",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -521291,7 +521291,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -521929,7 +521929,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "PunishDraw 5",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -522418,7 +522418,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "ThunderRes 10",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -522426,13 +522426,13 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Rec Level 1",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "1",
     "Table No.": "7"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -522691,8 +522691,8 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
-    "Skill 2": "Reload Speed 1",
+    "Skill 1": "Reload Spd 5",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "1",
     "Table No.": "7"
   },
@@ -522719,7 +522719,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Potential 1",
     "Charm Slot": "3",
     "Table No.": "7"
@@ -522747,7 +522747,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Defense 6",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -522825,7 +522825,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Gloves Off 5",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "1",
     "Table No.": "7"
   },
@@ -522957,7 +522957,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -523097,7 +523097,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -523139,8 +523139,8 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
-    "Skill 2": "Reload Speed 3",
+    "Skill 1": "Reload Spd 1",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -523482,7 +523482,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -523769,7 +523769,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "ElementAtk -1",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -524161,7 +524161,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "7"
@@ -524876,7 +524876,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Tranquilzr 3",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "1",
     "Table No.": "7"
   },
@@ -525072,7 +525072,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Gloves Off 5",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -525596,7 +525596,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Pierce Up -3",
     "Charm Slot": "1",
     "Table No.": "7"
@@ -525925,7 +525925,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Potential -1",
     "Charm Slot": "1",
     "Table No.": "7"
@@ -526233,7 +526233,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Bomb Boost -2",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -526562,7 +526562,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Psychic -6",
     "Charm Slot": "1",
     "Table No.": "7"
@@ -526709,7 +526709,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Expert -3",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -526723,7 +526723,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Water Atk 8",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -526758,7 +526758,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Loading -2",
     "Charm Slot": "3",
     "Table No.": "7"
@@ -526983,7 +526983,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stam Drain 2",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "1",
     "Table No.": "7"
   },
@@ -527228,7 +527228,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Hearing 3",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -527493,7 +527493,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Rapid Fire -1",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -527661,7 +527661,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -527836,7 +527836,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "7"
@@ -527941,7 +527941,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "7"
@@ -527956,7 +527956,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "ElementAtk 4",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -528033,7 +528033,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "KO 6",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -528067,7 +528067,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "7"
@@ -528186,7 +528186,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "7"
@@ -528327,7 +528327,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Evasion 2",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "1",
     "Table No.": "7"
   },
@@ -528446,7 +528446,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Destroyer 1",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "7"
   },
@@ -529040,7 +529040,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "7"
@@ -529110,7 +529110,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "7"
@@ -529243,7 +529243,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Dragon Res -8",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -529754,7 +529754,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "8"
@@ -530713,7 +530713,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -531707,7 +531707,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Stun 3",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -532358,7 +532358,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "8"
@@ -532386,7 +532386,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Anti-Theft 2",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -532575,7 +532575,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -532652,7 +532652,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Water Res -5",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -532722,7 +532722,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Heat Res -6",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -532883,7 +532883,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Normal S+ -1",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -532974,7 +532974,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Crag S+ 7",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -533016,7 +533016,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Mud/Snow 2",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -534038,7 +534038,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Health 5",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -534234,7 +534234,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "SpeedSetup 3",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -534563,7 +534563,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Power C+ 1",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -535130,7 +535130,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "8"
@@ -535354,7 +535354,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -535445,7 +535445,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Slice S+ -9",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -535914,7 +535914,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Psychic -7",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -536201,7 +536201,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Tremor Res 2",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -536229,7 +536229,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -536264,7 +536264,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Crag S+ 5",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -536635,7 +536635,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -536712,7 +536712,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -537062,7 +537062,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Antiseptic -2",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -537657,7 +537657,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Whim -6",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -538014,7 +538014,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -539365,7 +539365,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "8"
@@ -539855,7 +539855,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -540520,7 +540520,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Perception 6",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -540912,7 +540912,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -541129,7 +541129,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -541444,7 +541444,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -543411,7 +543411,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Dragon Res -5",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -543691,7 +543691,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Artillery 3",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -544349,7 +544349,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Ranger -7",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -544678,7 +544678,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -544916,7 +544916,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "8"
@@ -545007,7 +545007,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Defense 5",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -545161,7 +545161,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Maestro 1",
     "Charm Slot": "1",
     "Table No.": "8"
@@ -545728,7 +545728,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "LastingPwr -8",
     "Charm Slot": "2",
     "Table No.": "8"
@@ -545959,7 +545959,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Mud/Snow 2",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -547870,7 +547870,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -548038,7 +548038,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Artillery 4",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -548311,7 +548311,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Normal S+ -3",
     "Charm Slot": "2",
     "Table No.": "8"
@@ -548731,7 +548731,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -549158,7 +549158,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Ranger -4",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -550075,7 +550075,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Crag S+ 8",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -550572,7 +550572,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Clust S+ -2",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -550691,7 +550691,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -551909,7 +551909,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Wide-Range 9",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -552196,7 +552196,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -552420,7 +552420,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -552595,7 +552595,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "C. Range C+ -6",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -552805,7 +552805,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "8"
@@ -554184,7 +554184,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Normal S+ 6",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -554324,7 +554324,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "8"
@@ -555038,7 +555038,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Tremor Res 7",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -555283,7 +555283,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Poison -4",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -556102,7 +556102,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "8"
@@ -556151,7 +556151,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Transportr -9",
     "Charm Slot": "1",
     "Table No.": "8"
@@ -556305,7 +556305,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Attack 4",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -556578,7 +556578,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -557341,7 +557341,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Gluttony 1",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -557705,7 +557705,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Poison 4",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -557887,7 +557887,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Sleep C+ 9",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -558062,7 +558062,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -558286,7 +558286,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -558433,7 +558433,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -558573,7 +558573,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Bomb Boost -7",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -559196,7 +559196,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -559924,7 +559924,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -560603,7 +560603,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Gathering 12",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -560841,7 +560841,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "C. Range C+ -7",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -561289,7 +561289,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Attack -3",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -561338,7 +561338,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Sleep -10",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -562241,7 +562241,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Crag S+ -3",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -563158,7 +563158,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Wide-Range -1",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -564236,7 +564236,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Dungmaster 9",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -564306,7 +564306,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Cold Res -8",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -564362,14 +564362,14 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Dragon Res -10",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -564810,7 +564810,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -564985,7 +564985,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -565006,7 +565006,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Clust S+ -9",
     "Charm Slot": "1",
     "Table No.": "8"
@@ -565433,7 +565433,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -565510,7 +565510,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "8"
@@ -566210,7 +566210,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Stun -10",
     "Charm Slot": "1",
     "Table No.": "8"
@@ -567204,7 +567204,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "8"
@@ -567394,7 +567394,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stamina 5",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -568079,7 +568079,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Tranquilzr -2",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -568199,7 +568199,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "FastCharge 4",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -568681,7 +568681,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -568996,7 +568996,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Stam Recov -2",
     "Charm Slot": "2",
     "Table No.": "8"
@@ -569115,7 +569115,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Bomb Boost 5",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -569633,7 +569633,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Hunger 4",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -570061,7 +570061,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "ElementAtk 1",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -570131,7 +570131,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Blight Res 5",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -570235,7 +570235,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Guard -3",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -570620,7 +570620,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -570711,7 +570711,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Evasion 2",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -570977,7 +570977,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Wind Res -9",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -571215,7 +571215,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Fencing 3",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -571369,7 +571369,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Potential -2",
     "Charm Slot": "2",
     "Table No.": "8"
@@ -571986,7 +571986,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Handicraft 5",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -572377,7 +572377,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -572532,7 +572532,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Blight Res 3",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -572707,7 +572707,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Wind Res 3",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -572980,7 +572980,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Wind Res 2",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -573035,7 +573035,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "ThunderRes 2",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -573364,7 +573364,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Sharpener 2",
     "Charm Slot": "2",
     "Table No.": "8"
@@ -573392,7 +573392,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "KO -3",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -573414,7 +573414,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Tranquilzr 5",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -573497,7 +573497,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -573658,7 +573658,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "ThundrAtk -5",
     "Charm Slot": "2",
     "Table No.": "8"
@@ -573806,7 +573806,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Gloves Off 2",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -574023,7 +574023,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stam Recov 2",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "3",
     "Table No.": "8"
   },
@@ -574169,7 +574169,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Defense 2",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -574274,7 +574274,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Rapid Fire 2",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -574303,7 +574303,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Ice Atk 4",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -574449,7 +574449,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Pierce Up 1",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -574750,7 +574750,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Pellet Up 1",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -574807,7 +574807,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Tenderizer 5",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -574848,7 +574848,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "8"
@@ -575506,7 +575506,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -575836,7 +575836,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Blight Res 4",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -576171,7 +576171,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Sharpness 2",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -576725,7 +576725,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Status 2",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -576794,7 +576794,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Maestro -2",
     "Charm Slot": "1",
     "Table No.": "8"
@@ -577222,7 +577222,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Carving 3",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -577452,7 +577452,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "ElementAtk 2",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -577697,7 +577697,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Potential 3",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -578215,7 +578215,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Tenderizer -1",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -578335,7 +578335,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Gloves Off 2",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "2",
     "Table No.": "8"
   },
@@ -578488,7 +578488,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "ThundrAtk -10",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -578558,7 +578558,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Potential 2",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -578650,7 +578650,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Ice Atk 2",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "2",
     "Table No.": "8"
   },
@@ -578888,7 +578888,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "PunishDraw 4",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -579797,7 +579797,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -580309,7 +580309,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Hearing 5",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -580609,7 +580609,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "8"
@@ -580673,7 +580673,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Destroyer 3",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -580777,7 +580777,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "8"
@@ -580868,14 +580868,14 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Evade Dist 2",
     "Charm Slot": "0",
     "Table No.": "8"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Fire Atk 7",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -581107,7 +581107,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Loading 4",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -581142,7 +581142,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Guard Up 6",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -581554,14 +581554,14 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Handicraft 2",
     "Charm Slot": "0",
     "Table No.": "8"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Blight Res -3",
     "Charm Slot": "1",
     "Table No.": "8"
@@ -581590,7 +581590,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Tenderizer 2",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -581723,7 +581723,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fate 1",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "2",
     "Table No.": "8"
   },
@@ -581974,7 +581974,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "8"
@@ -582220,7 +582220,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Carving 1",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "1",
     "Table No.": "8"
   },
@@ -582380,7 +582380,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Maestro 8",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -582793,7 +582793,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Wind Res 3",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -582961,7 +582961,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Ice Res 6",
     "Charm Slot": "2",
     "Table No.": "8"
@@ -583283,7 +583283,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Maestro -9",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -583578,7 +583578,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fencing 2",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -583676,7 +583676,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Guard 6",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -583872,7 +583872,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stam Drain 1",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -583941,7 +583941,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Bomb Boost 2",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -584033,7 +584033,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Guard 4",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -584291,7 +584291,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Handicraft -1",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -584452,7 +584452,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Fate 2",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -584796,7 +584796,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fencing 2",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -584837,7 +584837,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Tranquilzr -1",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -585047,7 +585047,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Stun -9",
     "Charm Slot": "1",
     "Table No.": "8"
@@ -585068,7 +585068,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Constitutn -1",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -585838,7 +585838,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Fate 1",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -585901,7 +585901,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Stam Recov -1",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -586111,7 +586111,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Destroyer -1",
     "Charm Slot": "1",
     "Table No.": "8"
@@ -586133,7 +586133,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Tranquilzr 1",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -586160,7 +586160,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -586412,7 +586412,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Status -1",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -586545,7 +586545,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Destroyer 3",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -586580,7 +586580,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Pellet Up -2",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -586658,7 +586658,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Eating 5",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -586945,7 +586945,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Eating 5",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -587231,7 +587231,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -587386,7 +587386,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Eating 2",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -587770,7 +587770,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -588163,7 +588163,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Tenderizer 1",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "2",
     "Table No.": "8"
   },
@@ -588323,7 +588323,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Tranquilzr 1",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -588351,7 +588351,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -588393,7 +588393,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Stamina 3",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -588631,7 +588631,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "8"
@@ -589065,7 +589065,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -589114,7 +589114,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -589310,7 +589310,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Rapid Fire 2",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -589331,7 +589331,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Eating -3",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -589443,7 +589443,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Rapid Fire -3",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -589786,7 +589786,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "8"
@@ -589884,7 +589884,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -589913,7 +589913,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stamina 2",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -589990,7 +589990,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Recoil 4",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -590185,7 +590185,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -590360,7 +590360,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -590493,7 +590493,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Protection -9",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -591047,7 +591047,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Protection 7",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -591137,7 +591137,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -591298,7 +591298,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Stamina 3",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -591753,7 +591753,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Ice Res -5",
     "Charm Slot": "1",
     "Table No.": "8"
@@ -592153,7 +592153,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Sharpness 5",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -592348,7 +592348,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -592467,7 +592467,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -592635,7 +592635,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Tenderizer 2",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -592677,7 +592677,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "ThundrAtk -2",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -592712,7 +592712,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Fate 2",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -592803,7 +592803,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Constitutn 3",
     "Charm Slot": "1",
     "Table No.": "8"
@@ -592895,7 +592895,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Recoil 4",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -592999,7 +592999,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -593034,7 +593034,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "ElementAtk 1",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -593140,7 +593140,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Tenderizer 5",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -593504,7 +593504,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Normal Up 3",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -593552,7 +593552,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Hearing 2",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -593790,7 +593790,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Eating 3",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -594042,7 +594042,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Hunger 8",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -594112,7 +594112,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "ElementAtk 3",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -594658,7 +594658,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Evasion 2",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -594764,7 +594764,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Handicraft 5",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -594973,7 +594973,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Crit Draw -3",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -595015,7 +595015,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -595113,7 +595113,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Dragon Atk -1",
     "Charm Slot": "1",
     "Table No.": "8"
@@ -595148,7 +595148,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -595232,7 +595232,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Dragon Atk 5",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -595386,7 +595386,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Water Res -9",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -595890,7 +595890,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Evade Dist 2",
     "Charm Slot": "2",
     "Table No.": "8"
@@ -595974,7 +595974,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Ice Atk 8",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -596226,7 +596226,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Evasion -2",
     "Charm Slot": "2",
     "Table No.": "8"
@@ -596885,7 +596885,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fencing 1",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -596898,7 +596898,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Evasion -2",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -597017,7 +597017,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "8"
@@ -597031,7 +597031,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Health -7",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -597178,7 +597178,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Rec Speed 3",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -597493,7 +597493,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Water Res -9",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -597836,7 +597836,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Maestro 5",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -597858,7 +597858,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Potential 4",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -598333,7 +598333,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "ThunderRes 13",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -598488,7 +598488,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Blight Res 3",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "2",
     "Table No.": "8"
   },
@@ -598599,7 +598599,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Fate 3",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -598781,7 +598781,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -599341,7 +599341,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Recoil -1",
     "Charm Slot": "1",
     "Table No.": "8"
@@ -599432,7 +599432,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -599446,7 +599446,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Sheathing 2",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -599776,7 +599776,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Constitutn 1",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -599853,7 +599853,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fencing 1",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "2",
     "Table No.": "8"
   },
@@ -600041,7 +600041,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "ThunderRes -3",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -600216,7 +600216,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -600630,7 +600630,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Sharpness 4",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "1",
     "Table No.": "8"
   },
@@ -600699,7 +600699,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Water Res -2",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -600755,7 +600755,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Pierce Up -3",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -601000,7 +601000,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -601252,7 +601252,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -601315,7 +601315,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Gloves Off 1",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -601448,7 +601448,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Normal Up 1",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -601735,7 +601735,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Hunger 4",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -602316,7 +602316,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Fire Res 10",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -602512,7 +602512,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "ThunderRes -9",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -602869,7 +602869,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -602974,7 +602974,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "8"
@@ -603234,13 +603234,13 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Pellet Up 5",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "8"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Guard Up 4",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -603261,7 +603261,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Potential -3",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -603381,7 +603381,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Loading 6",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -603520,7 +603520,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -603647,7 +603647,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Guard 6",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -603660,7 +603660,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Artillery 6",
     "Charm Slot": "1",
     "Table No.": "8"
@@ -603857,7 +603857,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Pierce Up 5",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "8"
   },
@@ -604325,7 +604325,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -604563,7 +604563,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -604633,7 +604633,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Status -3",
     "Charm Slot": "0",
     "Table No.": "8"
@@ -605221,7 +605221,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -606033,7 +606033,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Water Res 4",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -606068,7 +606068,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -606474,7 +606474,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Clust S+ -9",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -606992,7 +606992,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "9"
@@ -608007,7 +608007,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -608035,7 +608035,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Attack -6",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -608357,7 +608357,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Combo Plus 5",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -608504,7 +608504,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Transportr 10",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -608938,7 +608938,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -609190,7 +609190,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Health 4",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -609918,7 +609918,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -610653,7 +610653,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "9"
@@ -611570,7 +611570,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Stun 5",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -611633,7 +611633,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Def Lock -5",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -611759,7 +611759,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Cold Res 1",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -611976,7 +611976,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Pierce S+ 6",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -612795,7 +612795,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -612809,7 +612809,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -613117,7 +613117,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Poison C+ -1",
     "Charm Slot": "1",
     "Table No.": "9"
@@ -613971,7 +613971,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Precision -3",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -614958,7 +614958,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Para C+ -8",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -615119,7 +615119,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Health -6",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -615343,7 +615343,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Poison 4",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -615931,7 +615931,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -616421,7 +616421,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -616925,7 +616925,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "C. Range C+ -2",
     "Charm Slot": "2",
     "Table No.": "9"
@@ -619095,7 +619095,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Attack 3",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -619382,7 +619382,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -619774,7 +619774,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Hunger -5",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -620390,14 +620390,14 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Spd Gather -10",
     "Charm Slot": "0",
     "Table No.": "9"
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -620873,7 +620873,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Hunger 1",
     "Charm Slot": "1",
     "Table No.": "9"
@@ -620978,7 +620978,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Normal S+ -6",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -621062,7 +621062,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -621265,7 +621265,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -621706,7 +621706,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "LastingPwr 4",
     "Charm Slot": "1",
     "Table No.": "9"
@@ -622427,7 +622427,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Power C+ -5",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -622735,7 +622735,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "C. Range C+ 3",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -623057,7 +623057,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -623288,7 +623288,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -623365,7 +623365,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Precision 8",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -623701,7 +623701,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -624548,7 +624548,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "LastingPwr -2",
     "Charm Slot": "1",
     "Table No.": "9"
@@ -624744,7 +624744,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Clust S+ 2",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -625101,7 +625101,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -625164,7 +625164,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "9"
@@ -625290,7 +625290,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Normal S+ -2",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -625745,7 +625745,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Hunger 10",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -626032,7 +626032,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "9"
@@ -626459,7 +626459,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Antiseptic -10",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -626522,7 +626522,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Health -10",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -626620,7 +626620,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -626851,7 +626851,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -627194,7 +627194,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "C. Range C+ 4",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -627502,7 +627502,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Anti-Theft -8",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -628048,7 +628048,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -628202,7 +628202,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -628321,7 +628321,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -628363,7 +628363,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -628454,7 +628454,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "9"
@@ -628923,7 +628923,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Bomb Boost 7",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -629140,7 +629140,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Power C+ -8",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -629448,7 +629448,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Combo Plus -1",
     "Charm Slot": "1",
     "Table No.": "9"
@@ -629595,7 +629595,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -630232,7 +630232,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Def Lock -3",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -630330,7 +630330,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Stun 8",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -630344,7 +630344,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Perception -9",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -630470,7 +630470,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -630519,7 +630519,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Artillery 3",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -630694,7 +630694,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -631198,7 +631198,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -631380,7 +631380,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -631639,7 +631639,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Ice Res -9",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -632003,7 +632003,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Crag S+ 3",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -632094,7 +632094,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -632318,7 +632318,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "9"
@@ -632339,7 +632339,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -632969,7 +632969,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "ThunderRes -2",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -633039,7 +633039,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Gathering -2",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -633130,7 +633130,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Slice S+ 2",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -633690,7 +633690,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Para C+ -8",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -634166,7 +634166,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Spd Gather -7",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -636350,7 +636350,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Clust S+ 7",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -636378,7 +636378,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "SpeedSetup 2",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -636756,7 +636756,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Dragon Res -2",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -636812,7 +636812,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "ThunderRes 3",
     "Charm Slot": "1",
     "Table No.": "9"
@@ -638079,7 +638079,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Cold Res 8",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -638191,7 +638191,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Antiseptic -9",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -638219,7 +638219,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "9"
@@ -638429,7 +638429,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -639031,7 +639031,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Def Lock -4",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -639206,7 +639206,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Transportr -6",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -639472,7 +639472,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -639514,7 +639514,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Crag S+ 3",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -639556,7 +639556,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Perception -9",
     "Charm Slot": "1",
     "Table No.": "9"
@@ -639696,7 +639696,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "C. Range C+ -1",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -639885,7 +639885,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -639955,7 +639955,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Exhaust C+ 2",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -640445,7 +640445,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Clust S+ 4",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -640655,7 +640655,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Cold Res 6",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -640879,7 +640879,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Sleep C+ 4",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -641355,7 +641355,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Antiseptic 6",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -641859,7 +641859,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Stun -7",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -643812,7 +643812,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Defense 4",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -644183,7 +644183,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Destroyer -1",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -644260,7 +644260,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -644771,7 +644771,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Destroyer -3",
     "Charm Slot": "1",
     "Table No.": "9"
@@ -644898,7 +644898,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Loading 4",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -644918,8 +644918,8 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
-    "Skill 2": "Reload Speed -2",
+    "Skill 1": "Reload Spd 6",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -645044,7 +645044,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -645072,7 +645072,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -645086,7 +645086,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Loading 1",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -645135,7 +645135,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Health -2",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -645415,7 +645415,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Ice Res 11",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -645625,7 +645625,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -645758,7 +645758,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -645814,7 +645814,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Attack 6",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -645975,7 +645975,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Stam Drain 3",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -646003,7 +646003,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Expert -9",
     "Charm Slot": "2",
     "Table No.": "9"
@@ -646360,7 +646360,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -647138,7 +647138,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Pellet Up 1",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -647200,7 +647200,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Status -8",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -647452,7 +647452,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "ThundrAtk -8",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -647774,7 +647774,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -647796,7 +647796,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fencing 5",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "1",
     "Table No.": "9"
   },
@@ -647824,7 +647824,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Ice Atk 7",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -647999,7 +647999,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Ice Atk 5",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -648146,7 +648146,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Wind Res 4",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -648342,7 +648342,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Sheathing 1",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "1",
     "Table No.": "9"
   },
@@ -648593,7 +648593,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Sharpness 2",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -648664,7 +648664,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Gloves Off 3",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "2",
     "Table No.": "9"
   },
@@ -648859,7 +648859,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Status -8",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -649090,7 +649090,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Guard 2",
     "Charm Slot": "1",
     "Table No.": "9"
@@ -649133,7 +649133,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "ElementAtk 2",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -649189,7 +649189,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Destroyer 5",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -649405,7 +649405,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "9"
@@ -649419,7 +649419,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Crit Draw 2",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -649973,7 +649973,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Protection 2",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -650155,7 +650155,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Sharpness 3",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -650749,7 +650749,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "9"
@@ -650868,7 +650868,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "9"
@@ -650911,7 +650911,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "PunishDraw 4",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -650959,7 +650959,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "9"
@@ -651393,7 +651393,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -651561,7 +651561,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Fire Atk -5",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -651765,7 +651765,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stam Recov 1",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -652163,7 +652163,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Ice Atk 2",
     "Charm Slot": "1",
     "Table No.": "9"
@@ -652317,7 +652317,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Dragon Res -5",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -652366,7 +652366,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -652415,7 +652415,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -652556,7 +652556,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Handicraft 4",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -653032,7 +653032,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Rapid Fire 1",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "1",
     "Table No.": "9"
   },
@@ -653347,7 +653347,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "KO 2",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -653360,14 +653360,14 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -653507,7 +653507,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Wide-Range 11",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -653613,7 +653613,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Dragon Atk 6",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -653906,7 +653906,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Guard Up -1",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -654074,7 +654074,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -654523,7 +654523,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Rapid Fire 4",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -654544,7 +654544,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Recoil 4",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -654915,7 +654915,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Wind Res 5",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -655230,7 +655230,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Evasion 4",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -655327,7 +655327,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Pellet Up 3",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -655523,7 +655523,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Status -3",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -655677,7 +655677,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Wide-Range -1",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -655936,7 +655936,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -656125,7 +656125,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Bomb Boost 9",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -656146,7 +656146,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Maestro -7",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -656343,7 +656343,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Evasion 1",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -656840,7 +656840,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Rapid Fire 5",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -656874,7 +656874,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -656895,7 +656895,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Protection 2",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -657287,8 +657287,8 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
-    "Skill 2": "Reload Speed 4",
+    "Skill 1": "Reload Spd 6",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -657427,7 +657427,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "9"
@@ -657567,7 +657567,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "9"
@@ -657974,7 +657974,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Pierce Up 2",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -658022,7 +658022,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Rapid Fire -1",
     "Charm Slot": "2",
     "Table No.": "9"
@@ -658295,7 +658295,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Water Res 3",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -658568,7 +658568,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -658743,7 +658743,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Dragon Atk -1",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -659451,7 +659451,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Pellet Up 5",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -659996,7 +659996,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Evasion 4",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -660375,7 +660375,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "KO 3",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -660696,7 +660696,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "9"
@@ -660837,7 +660837,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Sharpness 1",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "1",
     "Table No.": "9"
   },
@@ -661179,7 +661179,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Dragon Res 10",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -661515,7 +661515,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Stam Recov 3",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -661844,7 +661844,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -661901,7 +661901,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fencing 4",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -661999,7 +661999,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Rapid Fire 5",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -662082,7 +662082,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -662328,7 +662328,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Tranquilzr 3",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "1",
     "Table No.": "9"
   },
@@ -662369,7 +662369,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "PunishDraw 2",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -662481,7 +662481,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Wind Res -5",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -662740,7 +662740,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Evasion -2",
     "Charm Slot": "1",
     "Table No.": "9"
@@ -663391,7 +663391,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "9"
@@ -663532,7 +663532,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Handicraft 3",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "3",
     "Table No.": "9"
   },
@@ -663658,7 +663658,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Carving 3",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -663804,7 +663804,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "ThundrAtk -8",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -663875,7 +663875,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Destroyer 3",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -664273,7 +664273,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "PunishDraw 2",
     "Charm Slot": "1",
     "Table No.": "9"
@@ -664757,7 +664757,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Loading 2",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "1",
     "Table No.": "9"
   },
@@ -665044,7 +665044,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Tranquilzr 5",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -665114,7 +665114,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stamina 4",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -665155,7 +665155,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Expert 5",
     "Charm Slot": "1",
     "Table No.": "9"
@@ -665218,7 +665218,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "9"
@@ -665512,7 +665512,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "9"
@@ -665870,7 +665870,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Tranquilzr 3",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "1",
     "Table No.": "9"
   },
@@ -666311,7 +666311,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fate 1",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -666359,7 +666359,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Wind Res 1",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -666471,7 +666471,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Potential 3",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -666520,7 +666520,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -666584,7 +666584,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Water Atk 6",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -666653,7 +666653,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Carving 3",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -666829,7 +666829,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Rec Level 5",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -666954,7 +666954,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -667255,7 +667255,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Constitutn 1",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -668158,7 +668158,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Gloves Off 3",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -668249,7 +668249,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Evade Dist 2",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -668396,7 +668396,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Destroyer -3",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -668445,7 +668445,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Attack 10",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -668893,7 +668893,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Potential -1",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -668956,7 +668956,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Fire Res -6",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -668977,7 +668977,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Carving 2",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -669866,7 +669866,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Normal Up -1",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -669978,7 +669978,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Stam Recov -1",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -670160,7 +670160,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Hunger -8",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -670188,7 +670188,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "ThunderRes -5",
     "Charm Slot": "1",
     "Table No.": "9"
@@ -670231,7 +670231,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stam Recov 6",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -670454,7 +670454,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Maestro 5",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -670812,7 +670812,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Dragon Atk 5",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -670993,7 +670993,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Ice Res -7",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -671049,7 +671049,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "9"
@@ -671119,7 +671119,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Stam Drain 4",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -671232,7 +671232,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stam Recov 1",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "2",
     "Table No.": "9"
   },
@@ -671281,7 +671281,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Guard 5",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -671428,7 +671428,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Constitutn 5",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -671511,7 +671511,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "KO 3",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -671883,7 +671883,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Status 5",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "2",
     "Table No.": "9"
   },
@@ -671918,7 +671918,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Handicraft 1",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "1",
     "Table No.": "9"
   },
@@ -672877,14 +672877,14 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Eating 5",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "9"
   },
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stam Drain 4",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -672926,7 +672926,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Carving 4",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -673331,7 +673331,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -673605,7 +673605,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stam Drain 6",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -673646,7 +673646,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Artillery -4",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -673807,7 +673807,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Defense 2",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -674151,7 +674151,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Hearing 2",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -674171,7 +674171,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -674388,7 +674388,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Guard -2",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -674522,7 +674522,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Recoil 4",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "1",
     "Table No.": "9"
   },
@@ -674780,7 +674780,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -675159,7 +675159,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Hearing 1",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -675711,7 +675711,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "9"
@@ -675781,7 +675781,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Water Res 8",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -675789,7 +675789,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Blight Res 3",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -675865,7 +675865,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Hunger -1",
     "Charm Slot": "1",
     "Table No.": "9"
@@ -675907,7 +675907,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "9"
@@ -675928,7 +675928,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -676062,7 +676062,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Wind Res 4",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -676223,7 +676223,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Gloves Off 3",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "1",
     "Table No.": "9"
   },
@@ -676313,7 +676313,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Defense -7",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -676965,7 +676965,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Hearing 5",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -677279,7 +677279,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "9"
@@ -677349,7 +677349,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Tenderizer 3",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -677398,7 +677398,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Health 8",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -677475,7 +677475,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Fire Res 7",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -677587,7 +677587,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "ThundrAtk 1",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -677875,7 +677875,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "ElementAtk 2",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -677896,7 +677896,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Sheathing 2",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "1",
     "Table No.": "9"
   },
@@ -679232,7 +679232,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Evade Dist -1",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -679401,7 +679401,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Sheathing 3",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -679478,7 +679478,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stam Recov 3",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -679554,7 +679554,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -679687,7 +679687,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "9"
@@ -679947,7 +679947,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Evade Dist 6",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "9"
   },
@@ -680051,7 +680051,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Rapid Fire -3",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -680226,7 +680226,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "PunishDraw -2",
     "Charm Slot": "0",
     "Table No.": "9"
@@ -680534,7 +680534,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "10"
@@ -680653,7 +680653,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -680996,7 +680996,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Paralysis -3",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -681157,7 +681157,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Transportr -8",
     "Charm Slot": "1",
     "Table No.": "10"
@@ -681542,7 +681542,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Antiseptic 5",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -681591,7 +681591,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Bomb Boost 8",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -681794,7 +681794,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -682011,7 +682011,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Health 10",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -682725,7 +682725,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Health -6",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -682970,7 +682970,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -683222,7 +683222,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -686981,7 +686981,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Crag S+ -4",
     "Charm Slot": "2",
     "Table No.": "10"
@@ -687149,7 +687149,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Psychic 4",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -687380,14 +687380,14 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -687674,7 +687674,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -687807,7 +687807,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -688451,7 +688451,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Sense -1",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -688647,7 +688647,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Stun -2",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -688920,7 +688920,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -689403,7 +689403,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Precision 10",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -690075,7 +690075,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -690229,7 +690229,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -690649,7 +690649,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Whim 1",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -691860,7 +691860,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Wide-Range 7",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -692252,7 +692252,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -692343,7 +692343,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Water Res 4",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -693134,14 +693134,14 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Power C+ 9",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -693288,7 +693288,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -695178,7 +695178,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Artillery -8",
     "Charm Slot": "1",
     "Table No.": "10"
@@ -695402,7 +695402,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Pierce S+ 9",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -695437,7 +695437,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Rec Speed 3",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -695500,7 +695500,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -695682,7 +695682,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -696515,7 +696515,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Perception -4",
     "Charm Slot": "1",
     "Table No.": "10"
@@ -696753,7 +696753,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "LastingPwr -2",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -697439,7 +697439,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Perception -2",
     "Charm Slot": "1",
     "Table No.": "10"
@@ -697467,7 +697467,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "ThunderRes 8",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -698552,7 +698552,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Paralysis -6",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -700645,7 +700645,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Bomb Boost -8",
     "Charm Slot": "1",
     "Table No.": "10"
@@ -700855,7 +700855,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Heat Res 7",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -702878,7 +702878,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Paralysis 2",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -702948,7 +702948,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Ice Res 8",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -703158,7 +703158,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Crag S+ 4",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -703711,7 +703711,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Para C+ 1",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -704110,7 +704110,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -704705,7 +704705,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Gluttony 9",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -705307,7 +705307,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Sleep C+ -7",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -705503,7 +705503,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Artillery -1",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -705671,7 +705671,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Sleep C+ -4",
     "Charm Slot": "1",
     "Table No.": "10"
@@ -706182,7 +706182,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Poison 1",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -706350,7 +706350,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Expert -3",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -706406,7 +706406,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Spd Gather -6",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -706994,7 +706994,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -707120,7 +707120,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -707162,7 +707162,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -707204,7 +707204,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Combo Plus 1",
     "Charm Slot": "1",
     "Table No.": "10"
@@ -708163,7 +708163,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Whim 10",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -708499,7 +708499,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Hunger 8",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -708590,7 +708590,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "10"
@@ -708653,7 +708653,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -708709,7 +708709,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "10"
@@ -708800,7 +708800,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Defense -7",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -708828,7 +708828,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Dragon Res 2",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -708933,7 +708933,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -709171,7 +709171,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -709458,7 +709458,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Def Lock 3",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -709654,7 +709654,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Attack -4",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -710697,7 +710697,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Def Lock -2",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -710956,7 +710956,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -711523,7 +711523,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Def Lock -8",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -711747,7 +711747,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "SpeedSetup 6",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -712468,7 +712468,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Exhaust C+ 9",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -712482,7 +712482,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -712503,7 +712503,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Heat Res -10",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -712734,7 +712734,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Expert 5",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -712937,7 +712937,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -713210,7 +713210,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Rec Speed -1",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -713294,7 +713294,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Cold Res 1",
     "Charm Slot": "1",
     "Table No.": "10"
@@ -713322,7 +713322,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Clust S+ 2",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -713665,7 +713665,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Expert 7",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -713812,7 +713812,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Tremor Res -3",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -714183,7 +714183,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Maestro 2",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -714421,7 +714421,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Sleep -9",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -714540,7 +714540,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Para C+ 6",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -715002,7 +715002,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Combo Rate 5",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -715128,7 +715128,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -715464,7 +715464,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Exhaust C+ -9",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -715695,7 +715695,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "10"
@@ -715744,7 +715744,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "LastingPwr -6",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -715989,7 +715989,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "10"
@@ -716304,7 +716304,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -716395,7 +716395,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Water Res 1",
     "Charm Slot": "1",
     "Table No.": "10"
@@ -716801,7 +716801,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -717480,7 +717480,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Dungmaster -2",
     "Charm Slot": "1",
     "Table No.": "10"
@@ -717564,7 +717564,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Cold Res -1",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -717739,7 +717739,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Combo Rate -2",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -718894,7 +718894,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -719021,7 +719021,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Status 6",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -719132,7 +719132,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "ElementAtk -1",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -719370,7 +719370,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Sharpener 2",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -719979,7 +719979,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Destroyer 3",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -720511,7 +720511,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -720736,7 +720736,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Blight Res 3",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "1",
     "Table No.": "10"
   },
@@ -720869,7 +720869,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "ThundrAtk 1",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -721204,7 +721204,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Eating 2",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -721267,7 +721267,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Artillery -7",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -721296,7 +721296,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Sheathing 6",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -721421,7 +721421,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Bomb Boost 5",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -722261,8 +722261,8 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
-    "Skill 2": "Reload Speed -3",
+    "Skill 1": "Reload Spd 6",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -722296,7 +722296,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Artillery -9",
     "Charm Slot": "2",
     "Table No.": "10"
@@ -722478,7 +722478,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Destroyer 2",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -722500,7 +722500,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "PunishDraw 1",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -722899,7 +722899,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Status 4",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -723374,7 +723374,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Evade Dist 4",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -723745,7 +723745,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Psychic -6",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -723815,7 +723815,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "3",
     "Table No.": "10"
@@ -724054,7 +724054,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Destroyer 5",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -724228,7 +724228,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Destroyer 2",
     "Charm Slot": "1",
     "Table No.": "10"
@@ -724298,7 +724298,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -724354,7 +724354,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Status 2",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -724536,7 +724536,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -724662,7 +724662,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Rapid Fire 3",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -725055,7 +725055,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Evade Dist 4",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -725797,13 +725797,13 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Evade Dist 4",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "10"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Pellet Up -2",
     "Charm Slot": "2",
     "Table No.": "10"
@@ -725992,7 +725992,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "3",
     "Table No.": "10"
@@ -726195,7 +726195,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Fate -2",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -726307,7 +726307,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Dragon Res -10",
     "Charm Slot": "1",
     "Table No.": "10"
@@ -726447,7 +726447,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "PunishDraw -3",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -726566,7 +726566,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Rapid Fire -2",
     "Charm Slot": "1",
     "Table No.": "10"
@@ -726706,7 +726706,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Guard -3",
     "Charm Slot": "1",
     "Table No.": "10"
@@ -726769,7 +726769,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Fate -2",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -726874,7 +726874,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Rec Level 2",
     "Charm Slot": "1",
     "Table No.": "10"
@@ -727105,7 +727105,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Water Atk -10",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -727168,7 +727168,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Ice Atk 9",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -727694,7 +727694,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Recoil 1",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -727805,7 +727805,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Tranquilzr 3",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -728148,7 +728148,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Dragon Atk 6",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -728520,7 +728520,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Potential 3",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -728736,7 +728736,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Hearing 3",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -728898,7 +728898,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "FastCharge 3",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -729023,7 +729023,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Wide-Range -6",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -729073,7 +729073,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "ThundrAtk 7",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -729128,7 +729128,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -729255,7 +729255,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "KO 5",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -729366,7 +729366,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Stam Drain 1",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -729415,7 +729415,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Rec Speed -10",
     "Charm Slot": "1",
     "Table No.": "10"
@@ -729688,7 +729688,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Fate -2",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -729702,7 +729702,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -729843,7 +729843,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Status 4",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "2",
     "Table No.": "10"
   },
@@ -730403,7 +730403,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Tranquilzr 4",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -730570,7 +730570,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Water Atk 2",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -730956,7 +730956,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Guard 4",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -731061,7 +731061,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Water Atk 5",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -731186,7 +731186,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "10"
@@ -731200,7 +731200,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "10"
@@ -731214,7 +731214,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -731326,7 +731326,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "10"
@@ -731348,7 +731348,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fencing 3",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -731375,7 +731375,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Dragon Res 11",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -731439,7 +731439,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Ice Atk 6",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -732082,7 +732082,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "PunishDraw 3",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -732370,7 +732370,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "KO 4",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -732797,7 +732797,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Loading 5",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -732824,7 +732824,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -732895,7 +732895,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Constitutn 2",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -732937,7 +732937,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Pellet Up 4",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -733265,7 +733265,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -733448,7 +733448,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Dragon Atk 3",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -733546,7 +733546,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Rapid Fire 3",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -733720,7 +733720,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Stam Recov 2",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -733952,7 +733952,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Destroyer 4",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -734022,7 +734022,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Guard Up 1",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -734168,7 +734168,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -734210,7 +734210,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -734700,8 +734700,8 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
-    "Skill 2": "Reload Speed -3",
+    "Skill 1": "Reload Spd 6",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -734742,7 +734742,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -734875,7 +734875,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -735184,7 +735184,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "FastCharge 1",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "1",
     "Table No.": "10"
   },
@@ -735687,7 +735687,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Stam Drain 3",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -735828,7 +735828,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Sharpness 2",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -735897,7 +735897,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Wide-Range -8",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -735918,7 +735918,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Maestro 10",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -735939,7 +735939,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -735967,7 +735967,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -736233,7 +736233,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Pierce Up 2",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -736324,14 +736324,14 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "10"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Fate -2",
     "Charm Slot": "1",
     "Table No.": "10"
@@ -736345,7 +736345,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Ice Atk 5",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -736401,7 +736401,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Psychic -9",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -736605,7 +736605,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Carving 2",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "1",
     "Table No.": "10"
   },
@@ -736668,7 +736668,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Guard 2",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "3",
     "Table No.": "10"
   },
@@ -736682,7 +736682,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Recoil 5",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -736786,7 +736786,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Protection -3",
     "Charm Slot": "3",
     "Table No.": "10"
@@ -736863,7 +736863,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "10"
@@ -736934,7 +736934,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "ElementAtk 2",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -737227,7 +737227,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Water Res 1",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -737277,7 +737277,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Pellet Up 2",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -737585,7 +737585,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Evade Dist 5",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -737718,7 +737718,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Guard Up 4",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "2",
     "Table No.": "10"
   },
@@ -738025,14 +738025,14 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Fire Res -3",
     "Charm Slot": "0",
     "Table No.": "10"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "10"
@@ -738172,7 +738172,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Ice Atk -10",
     "Charm Slot": "1",
     "Table No.": "10"
@@ -738207,7 +738207,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -738326,7 +738326,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Attack -10",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -738677,7 +738677,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "ThundrAtk 5",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "1",
     "Table No.": "10"
   },
@@ -738858,14 +738858,14 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "10"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -738942,7 +738942,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "FastCharge 2",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -739040,7 +739040,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -739061,7 +739061,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Potential 4",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -739279,14 +739279,14 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "FastCharge 2",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "10"
   },
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Pierce Up 4",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -739307,7 +739307,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "ElementAtk 3",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -739369,7 +739369,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "ElementAtk 2",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -739657,7 +739657,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fire Atk 6",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "1",
     "Table No.": "10"
   },
@@ -739810,7 +739810,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Tenderizer -3",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -739831,7 +739831,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Protection -1",
     "Charm Slot": "1",
     "Table No.": "10"
@@ -739866,7 +739866,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Fire Res 4",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -739887,7 +739887,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Constitutn -3",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -740028,7 +740028,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Pellet Up 5",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -740202,7 +740202,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -740350,7 +740350,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Recoil 4",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -740546,7 +740546,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Ice Atk 4",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -740944,7 +740944,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "ElementAtk -1",
     "Charm Slot": "1",
     "Table No.": "10"
@@ -741084,7 +741084,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -741211,7 +741211,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fate 4",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -741385,7 +741385,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Protection 6",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -741714,7 +741714,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Wind Res -9",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -741869,7 +741869,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Gloves Off 2",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -741918,7 +741918,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Hearing 1",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -742002,7 +742002,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "KO 1",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "2",
     "Table No.": "10"
   },
@@ -742015,7 +742015,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Pellet Up 3",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -742876,7 +742876,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Hearing 1",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -742891,7 +742891,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Carving 2",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -743520,7 +743520,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Expert 1",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -743759,7 +743759,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stam Drain 5",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -744122,7 +744122,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "10"
@@ -744374,7 +744374,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -744557,7 +744557,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Recoil 3",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "1",
     "Table No.": "10"
   },
@@ -744717,7 +744717,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "10"
@@ -744934,7 +744934,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Stun 4",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -745046,7 +745046,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Stam Drain 4",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -745187,7 +745187,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stam Drain 5",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -745683,7 +745683,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Potential 2",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -746187,7 +746187,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Crit Draw -1",
     "Charm Slot": "3",
     "Table No.": "10"
@@ -746509,7 +746509,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "10"
@@ -746719,7 +746719,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -746831,7 +746831,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "PunishDraw 2",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -747175,7 +747175,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Hearing 2",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "1",
     "Table No.": "10"
   },
@@ -747189,7 +747189,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Pellet Up 3",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -747336,7 +747336,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fencing 4",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -747350,7 +747350,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "ThundrAtk 2",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -747538,7 +747538,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Rapid Fire 1",
     "Charm Slot": "1",
     "Table No.": "10"
@@ -747650,7 +747650,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Dragon Atk -8",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -748162,7 +748162,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Water Atk 6",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -748553,7 +748553,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Pierce Up 1",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -748973,7 +748973,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Guard Up 1",
     "Charm Slot": "2",
     "Table No.": "10"
@@ -749386,7 +749386,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Evasion -3",
     "Charm Slot": "2",
     "Table No.": "10"
@@ -749575,7 +749575,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Expert 6",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -749779,7 +749779,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Wind Res 1",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -749884,7 +749884,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "PunishDraw 1",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -749925,7 +749925,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Rapid Fire 2",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -750157,7 +750157,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "ThundrAtk 1",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -750380,7 +750380,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Fire Atk -6",
     "Charm Slot": "2",
     "Table No.": "10"
@@ -750555,7 +750555,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Guard Up -1",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -750681,7 +750681,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Attack 5",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -751465,7 +751465,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Loading 2",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -751584,7 +751584,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "KO 3",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -751906,7 +751906,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -751934,7 +751934,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Stam Recov -1",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -751955,7 +751955,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Rec Speed 4",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -752060,7 +752060,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Destroyer -1",
     "Charm Slot": "2",
     "Table No.": "10"
@@ -752151,7 +752151,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "10"
@@ -752410,7 +752410,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "10"
@@ -752648,7 +752648,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "10"
@@ -752893,7 +752893,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Tranquilzr -2",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -753076,7 +753076,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "ThundrAtk 5",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "10"
   },
@@ -753180,7 +753180,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "10"
@@ -753649,7 +753649,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Fire Res -9",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -753692,7 +753692,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Wind Res 3",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "1",
     "Table No.": "10"
   },
@@ -753824,7 +753824,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Recoil -2",
     "Charm Slot": "2",
     "Table No.": "10"
@@ -753929,7 +753929,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Tenderizer -3",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -754272,7 +754272,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Stam Drain -1",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -754664,7 +754664,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Expert 5",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -754811,7 +754811,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Rec Level 1",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -755113,7 +755113,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Pellet Up 1",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "1",
     "Table No.": "10"
   },
@@ -755441,14 +755441,14 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Stam Recov -2",
     "Charm Slot": "0",
     "Table No.": "10"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Rec Speed 9",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -755504,7 +755504,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Health 1",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -755567,7 +755567,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "3",
     "Table No.": "10"
@@ -755749,7 +755749,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Rec Speed 1",
     "Charm Slot": "1",
     "Table No.": "10"
@@ -755945,7 +755945,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Evade Dist 4",
     "Charm Slot": "0",
     "Table No.": "10"
@@ -756596,7 +756596,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "11"
@@ -756715,7 +756715,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Pellet S+ 6",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -758003,7 +758003,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Exhaust C+ -9",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -758388,7 +758388,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Gathering -1",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -759144,7 +759144,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -759249,7 +759249,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Bomb Boost 3",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -759354,7 +759354,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -760740,7 +760740,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Fire Res -7",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -761531,7 +761531,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Gathering 7",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -761937,7 +761937,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Normal S+ 8",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -762441,7 +762441,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "11"
@@ -762686,7 +762686,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Poison -8",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -762749,7 +762749,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Poison 7",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -763274,7 +763274,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -763834,7 +763834,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Sense -2",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -764100,7 +764100,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Psychic 8",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -764653,7 +764653,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -764772,7 +764772,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Health 6",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -765570,7 +765570,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Pierce S+ 3",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -765668,7 +765668,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Gluttony 10",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -765703,7 +765703,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "11"
@@ -767383,7 +767383,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Pellet S+ 10",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -767558,7 +767558,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -767614,7 +767614,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -767824,7 +767824,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -768013,7 +768013,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Whim 5",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -768195,7 +768195,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Clust S+ -1",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -768629,7 +768629,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Pierce S+ 8",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -768888,7 +768888,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "11"
@@ -769385,7 +769385,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "11"
@@ -770876,7 +770876,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -770932,7 +770932,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "C. Range C+ 9",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -771212,7 +771212,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Maestro 1",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -771744,7 +771744,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Defense 6",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -772115,7 +772115,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Power C+ 2",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -772164,7 +772164,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -772451,7 +772451,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "11"
@@ -772479,7 +772479,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Ranger 2",
     "Charm Slot": "2",
     "Table No.": "11"
@@ -772752,7 +772752,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Def Lock -5",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -772899,7 +772899,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Poison -3",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -772969,7 +772969,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Fire Res 2",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -773137,7 +773137,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Sleep C+ -1",
     "Charm Slot": "1",
     "Table No.": "11"
@@ -773319,7 +773319,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Whim 6",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -773501,7 +773501,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Rec Speed -2",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -774929,7 +774929,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "11"
@@ -774978,7 +774978,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Para C+ 10",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -775356,7 +775356,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -775454,7 +775454,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Pellet S+ -4",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -775580,7 +775580,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Psychic -3",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -775685,7 +775685,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Tremor Res -10",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -775811,7 +775811,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Psychic -4",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -775972,14 +775972,14 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Maestro 8",
     "Charm Slot": "0",
     "Table No.": "11"
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -776182,7 +776182,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -776574,7 +776574,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Defense -5",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -776686,7 +776686,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Sleep C+ -4",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -777750,7 +777750,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Poison C+ -8",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -777792,7 +777792,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Health 9",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -778023,7 +778023,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Combo Plus 7",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -778226,7 +778226,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -780053,7 +780053,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -780375,7 +780375,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -781201,7 +781201,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -781677,7 +781677,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -781901,7 +781901,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Wide-Range 9",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -782111,7 +782111,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Slice S+ 7",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -782720,7 +782720,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Combo Plus 10",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -783252,7 +783252,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -783406,7 +783406,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -783763,7 +783763,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "11"
@@ -783931,7 +783931,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Ice Res 4",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -783980,7 +783980,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Para C+ -10",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -784099,7 +784099,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Pierce S+ -7",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -784155,7 +784155,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Sense 10",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -784512,7 +784512,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -784918,7 +784918,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "11"
@@ -785919,7 +785919,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Precision 3",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -786178,7 +786178,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Sense 4",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -786297,7 +786297,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -786521,7 +786521,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Ranger -1",
     "Charm Slot": "1",
     "Table No.": "11"
@@ -786556,7 +786556,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "11"
@@ -787634,7 +787634,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "SpeedSetup 7",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -788124,7 +788124,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -788341,7 +788341,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Crag S+ 9",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -788600,7 +788600,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Whim -5",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -789132,7 +789132,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Bomb Boost 4",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -789167,7 +789167,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -789748,7 +789748,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Status -4",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -790245,7 +790245,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -790490,7 +790490,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Combo Rate 5",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -790742,7 +790742,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Precision 2",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -791414,7 +791414,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -791505,7 +791505,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Slice S+ -2",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -791582,7 +791582,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -792828,7 +792828,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "LastingPwr 7",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -793745,7 +793745,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -794173,7 +794173,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Destroyer 2",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "11"
   },
@@ -794277,7 +794277,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -795089,7 +795089,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -795453,7 +795453,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Rec Level -3",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -795530,7 +795530,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Stam Recov -3",
     "Charm Slot": "1",
     "Table No.": "11"
@@ -795558,7 +795558,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -795678,7 +795678,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Rapid Fire 2",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "2",
     "Table No.": "11"
   },
@@ -795769,7 +795769,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fencing 5",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "11"
   },
@@ -795859,7 +795859,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Fencing -3",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -795880,7 +795880,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Pellet Up 1",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -796378,7 +796378,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Eating 4",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "11"
   },
@@ -796496,7 +796496,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Expert -3",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -796525,7 +796525,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Carving 2",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "1",
     "Table No.": "11"
   },
@@ -796678,7 +796678,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Evade Dist 4",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -797098,7 +797098,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Expert 6",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -797393,7 +797393,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Status 6",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "11"
   },
@@ -797469,7 +797469,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Dragon Res -7",
     "Charm Slot": "3",
     "Table No.": "11"
@@ -797505,7 +797505,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Hearing 2",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "11"
   },
@@ -797875,7 +797875,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Attack 9",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -798183,7 +798183,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "KO -1",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -798246,7 +798246,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Eating -1",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -798561,7 +798561,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Hearing -1",
     "Charm Slot": "2",
     "Table No.": "11"
@@ -798575,7 +798575,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Stam Recov 3",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -798631,7 +798631,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -798736,7 +798736,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -799017,7 +799017,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fire Atk 1",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "1",
     "Table No.": "11"
   },
@@ -799205,7 +799205,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Pierce Up 2",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -799233,7 +799233,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -799331,7 +799331,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Crit Draw 3",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -799499,7 +799499,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Expert 1",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -800095,7 +800095,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Protection 4",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "11"
   },
@@ -800906,7 +800906,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -801284,7 +801284,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Tenderizer -1",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -801341,7 +801341,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Recoil 4",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "11"
   },
@@ -801403,7 +801403,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -801543,7 +801543,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -801676,7 +801676,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -801733,7 +801733,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "FastCharge 5",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "11"
   },
@@ -801746,7 +801746,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Guard -2",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -802047,7 +802047,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "11"
@@ -802216,14 +802216,14 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fate 3",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "11"
   },
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Hearing 1",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "11"
   },
@@ -802530,7 +802530,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Pellet Up 3",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -802699,7 +802699,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Loading 2",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "11"
   },
@@ -803083,7 +803083,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Handicraft 3",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -803266,7 +803266,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Ice Atk 7",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "11"
   },
@@ -803636,7 +803636,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Psychic -8",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -803671,7 +803671,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Defense 5",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -803909,7 +803909,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Fate 1",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -803965,7 +803965,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Hearing 3",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -804343,7 +804343,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Dragon Res 10",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -804749,7 +804749,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "11"
@@ -804861,7 +804861,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Maestro 4",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -804966,7 +804966,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -805057,7 +805057,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -805155,7 +805155,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "3",
     "Table No.": "11"
@@ -805268,7 +805268,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Potential 4",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "11"
   },
@@ -805582,7 +805582,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -805757,7 +805757,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Sheathing 4",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -805989,7 +805989,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Pellet Up 4",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "11"
   },
@@ -806800,7 +806800,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Constitutn -3",
     "Charm Slot": "2",
     "Table No.": "11"
@@ -806822,7 +806822,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Rec Level 1",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "1",
     "Table No.": "11"
   },
@@ -807326,7 +807326,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Protection 6",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "11"
   },
@@ -807815,7 +807815,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Water Atk 8",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -808732,7 +808732,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Guard Up 1",
     "Charm Slot": "1",
     "Table No.": "11"
@@ -808865,7 +808865,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "ElementAtk 2",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -809040,7 +809040,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "11"
@@ -809096,7 +809096,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -809145,14 +809145,14 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Hunger 10",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -809243,7 +809243,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Constitutn 3",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -809432,7 +809432,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "FastCharge -3",
     "Charm Slot": "1",
     "Table No.": "11"
@@ -809734,7 +809734,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Normal Up 1",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "2",
     "Table No.": "11"
   },
@@ -809803,7 +809803,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "11"
@@ -809993,7 +809993,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Guard 2",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "11"
   },
@@ -810314,7 +810314,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "PunishDraw 1",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -810622,7 +810622,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Gloves Off 3",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -810664,7 +810664,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Health 11",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -810720,7 +810720,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "PunishDraw -1",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -811148,7 +811148,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stam Recov 1",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "3",
     "Table No.": "11"
   },
@@ -811175,7 +811175,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Stun -5",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -811322,14 +811322,14 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Guard 3",
     "Charm Slot": "0",
     "Table No.": "11"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "KO -3",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -811603,7 +811603,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Guard Up 1",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "1",
     "Table No.": "11"
   },
@@ -811679,7 +811679,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Guard 1",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -811931,7 +811931,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -812204,7 +812204,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -812799,7 +812799,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Attack 2",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -812869,7 +812869,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Sharpener -7",
     "Charm Slot": "1",
     "Table No.": "11"
@@ -812946,7 +812946,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Pierce Up 3",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -813262,7 +813262,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fire Atk 4",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "11"
   },
@@ -813430,13 +813430,13 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Constitutn 4",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "11"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Evade Dist 2",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -813556,7 +813556,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stamina 1",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "11"
   },
@@ -813738,7 +813738,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Blight Res 1",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "11"
   },
@@ -813828,7 +813828,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Stam Recov 3",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -813989,7 +813989,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -814045,7 +814045,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -814214,13 +814214,13 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Gloves Off 4",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "11"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Stamina -3",
     "Charm Slot": "2",
     "Table No.": "11"
@@ -814248,7 +814248,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Handicraft 2",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -814430,7 +814430,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Fire Atk -8",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -814767,7 +814767,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Rec Level 5",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "11"
   },
@@ -814830,13 +814830,13 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Dragon Atk 7",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "11"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Crit Draw 2",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -814914,7 +814914,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Rapid Fire 4",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "11"
   },
@@ -814983,7 +814983,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -815054,7 +815054,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "ThundrAtk 6",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "11"
   },
@@ -815761,7 +815761,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Sharpness 1",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "11"
   },
@@ -815824,7 +815824,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Evasion 3",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "11"
   },
@@ -816068,7 +816068,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Water Res 8",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -816671,7 +816671,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Wind Res 5",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "11"
   },
@@ -817356,7 +817356,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Constitutn -3",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -817552,7 +817552,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -818357,7 +818357,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Pellet Up -1",
     "Charm Slot": "1",
     "Table No.": "11"
@@ -818658,7 +818658,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Normal Up 3",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -818700,7 +818700,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Dragon Res 2",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -819064,7 +819064,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "ElementAtk 3",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -819092,7 +819092,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Sheathing 3",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -819162,7 +819162,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Rec Level 1",
     "Charm Slot": "2",
     "Table No.": "11"
@@ -819218,8 +819218,8 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
-    "Skill 2": "Reload Speed -1",
+    "Skill 1": "Reload Spd 2",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "2",
     "Table No.": "11"
   },
@@ -819513,7 +819513,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "KO 6",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "11"
   },
@@ -819617,7 +819617,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Recoil 2",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -819785,7 +819785,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "11"
@@ -820248,7 +820248,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Wind Res 3",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "2",
     "Table No.": "11"
   },
@@ -820303,7 +820303,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Potential 4",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -820528,7 +820528,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Guard Up 1",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "11"
   },
@@ -820948,7 +820948,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Rec Level 3",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "11"
   },
@@ -821087,7 +821087,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -821115,7 +821115,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Recoil 2",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -821277,7 +821277,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fencing 5",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "11"
   },
@@ -821290,7 +821290,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Loading 1",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -821907,7 +821907,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Sheathing 2",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "11"
   },
@@ -822571,7 +822571,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "ThundrAtk 6",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -823019,7 +823019,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "ThundrAtk 1",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -823048,7 +823048,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fate 2",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "11"
   },
@@ -823138,7 +823138,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Constitutn 3",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -823208,7 +823208,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "ElementAtk -3",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -823859,7 +823859,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Water Atk 6",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -824153,7 +824153,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Crit Draw 1",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -824349,7 +824349,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Rapid Fire 1",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -824503,7 +824503,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Evasion -3",
     "Charm Slot": "1",
     "Table No.": "11"
@@ -824622,7 +824622,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Bomb Boost -2",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -824868,7 +824868,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stam Recov 3",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "11"
   },
@@ -825036,7 +825036,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Potential 5",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "11"
   },
@@ -825420,7 +825420,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Destroyer 2",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -825441,7 +825441,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "11"
@@ -825777,7 +825777,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "11"
@@ -825945,7 +825945,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Loading -3",
     "Charm Slot": "1",
     "Table No.": "11"
@@ -826148,7 +826148,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Psychic -8",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -826281,7 +826281,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Crit Draw 1",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -826974,7 +826974,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Health 3",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -827332,13 +827332,13 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Handicraft 5",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "11"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -827696,7 +827696,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Sharpness 3",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "11"
   },
@@ -827716,7 +827716,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Stam Drain 3",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -827927,7 +827927,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Wind Res 3",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "11"
   },
@@ -828263,7 +828263,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stam Recov 4",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "11"
   },
@@ -828431,7 +828431,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Tranquilzr 1",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "11"
   },
@@ -828766,7 +828766,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Bomb Boost 2",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -828955,7 +828955,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -829193,7 +829193,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "3",
     "Table No.": "11"
@@ -829201,7 +829201,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Potential 6",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "11"
   },
@@ -829361,7 +829361,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "11"
@@ -829396,7 +829396,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Fire Atk -8",
     "Charm Slot": "1",
     "Table No.": "11"
@@ -829466,7 +829466,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Fencing 1",
     "Charm Slot": "1",
     "Table No.": "11"
@@ -829802,7 +829802,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Gloves Off -1",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -829886,7 +829886,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Dragon Atk 7",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -830397,7 +830397,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "ThundrAtk 4",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -830692,7 +830692,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Blight Res 5",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "11"
   },
@@ -830971,7 +830971,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Status -1",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -831062,7 +831062,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -831076,7 +831076,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "11"
@@ -831104,7 +831104,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Evade Dist 1",
     "Charm Slot": "1",
     "Table No.": "11"
@@ -831168,7 +831168,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Wind Res 3",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "11"
   },
@@ -831294,7 +831294,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Evasion 1",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "11"
   },
@@ -832231,7 +832231,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -833043,7 +833043,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Whim 2",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -833701,14 +833701,14 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Anti-Theft 2",
     "Charm Slot": "0",
     "Table No.": "12"
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -834184,7 +834184,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -834660,7 +834660,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Wide-Range 8",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -834702,7 +834702,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -834912,7 +834912,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "12"
@@ -835339,7 +835339,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "12"
@@ -835360,7 +835360,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "12"
@@ -835409,7 +835409,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Water Res 9",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -835444,7 +835444,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "12"
@@ -835493,7 +835493,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Whim -7",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -836186,7 +836186,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Combo Plus 10",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -836333,7 +836333,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "ThunderRes 9",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -836557,7 +836557,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Clust S+ -10",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -837985,7 +837985,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Sleep C+ -8",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -838076,7 +838076,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "12"
@@ -838461,7 +838461,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "SpeedSetup -7",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -839014,7 +839014,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -839273,7 +839273,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Rec Speed 2",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -840316,7 +840316,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -840666,7 +840666,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -840680,7 +840680,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -842451,7 +842451,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -843228,7 +843228,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -843648,7 +843648,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Para C+ 5",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -843760,7 +843760,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "12"
@@ -844075,7 +844075,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Antiseptic 1",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -844173,7 +844173,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Whim 5",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -844271,7 +844271,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "LastingPwr -5",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -845342,7 +845342,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Fire Res 2",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -845447,7 +845447,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Gathering 6",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -845531,7 +845531,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Ranger 3",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -846203,7 +846203,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Stun -6",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -846343,7 +846343,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -846420,7 +846420,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Poison C+ 9",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -847183,7 +847183,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -847981,7 +847981,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -848086,7 +848086,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Transportr 5",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -848345,7 +848345,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "12"
@@ -848695,7 +848695,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Para C+ 9",
     "Charm Slot": "1",
     "Table No.": "12"
@@ -848800,7 +848800,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Normal S+ -5",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -849241,7 +849241,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -849675,7 +849675,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Exhaust C+ 5",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -849759,7 +849759,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Expert -7",
     "Charm Slot": "1",
     "Table No.": "12"
@@ -849906,7 +849906,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Perception -5",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -850011,7 +850011,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Antiseptic -4",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -850235,7 +850235,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Perception -10",
     "Charm Slot": "1",
     "Table No.": "12"
@@ -850347,7 +850347,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Poison 4",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -850648,7 +850648,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Sense 9",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -850816,7 +850816,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Gathering 13",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -851103,7 +851103,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -851334,7 +851334,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Expert -5",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -851432,7 +851432,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "12"
@@ -851943,7 +851943,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -851978,7 +851978,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Paralysis 5",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -852139,7 +852139,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "SpeedSetup -10",
     "Charm Slot": "1",
     "Table No.": "12"
@@ -852356,7 +852356,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -852566,7 +852566,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Poison C+ -7",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -852629,7 +852629,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Dungmaster 1",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -854400,7 +854400,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Sleep C+ -4",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -854582,7 +854582,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "C. Range C+ 5",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -854785,7 +854785,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Poison -1",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -856178,7 +856178,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Precision 6",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -856199,7 +856199,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Expert 5",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -856542,7 +856542,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Combo Rate -4",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -856556,7 +856556,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "12"
@@ -856640,7 +856640,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -856654,7 +856654,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -856731,7 +856731,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Slice S+ 1",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -857088,7 +857088,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Poison C+ 9",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -857340,7 +857340,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Hunger -6",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -857361,7 +857361,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Dungmaster 6",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -857529,7 +857529,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "SpeedSetup 4",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -858040,7 +858040,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Clust S+ 9",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -858523,7 +858523,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -859349,7 +859349,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Combo Rate 9",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -859405,7 +859405,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -859454,7 +859454,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -859524,7 +859524,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -859664,7 +859664,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Expert -5",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -861036,7 +861036,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -861484,7 +861484,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Pellet S+ -2",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -861631,7 +861631,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "SpeedSetup 3",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -861869,7 +861869,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -862513,7 +862513,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Dungmaster 2",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -862541,7 +862541,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Pierce S+ 2",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -862975,7 +862975,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Cold Res 3",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -863549,7 +863549,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Pierce S+ -8",
     "Charm Slot": "1",
     "Table No.": "12"
@@ -864270,7 +864270,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Pellet S+ -8",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -864914,7 +864914,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Power C+ 9",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -865068,7 +865068,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Def Lock -1",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -865243,7 +865243,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Artillery 4",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -865313,7 +865313,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Spd Gather -5",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -866139,7 +866139,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Wide-Range -2",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -866482,7 +866482,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Poison -6",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -866524,7 +866524,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -867448,7 +867448,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Wide-Range -10",
     "Charm Slot": "2",
     "Table No.": "12"
@@ -868379,7 +868379,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Exhaust C+ -5",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -868442,7 +868442,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -869282,7 +869282,7 @@ const data = [
   },
   {
     "Charm Name": "Common Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -869485,7 +869485,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Dragon Res -2",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -869527,7 +869527,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Status -1",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -870045,7 +870045,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Bomb Boost -4",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -870080,7 +870080,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "12"
@@ -870206,7 +870206,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Ice Atk -4",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -870451,7 +870451,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Expert -5",
     "Charm Slot": "3",
     "Table No.": "12"
@@ -870465,7 +870465,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Bomb Boost 4",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -870781,7 +870781,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Potential 5",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -870899,7 +870899,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "12"
@@ -871061,7 +871061,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stam Recov 4",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -871487,7 +871487,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -871627,14 +871627,14 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "ThunderRes -9",
     "Charm Slot": "0",
     "Table No.": "12"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -871774,7 +871774,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Sharpener 8",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -872124,14 +872124,14 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Rec Level -3",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -872502,7 +872502,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -872964,7 +872964,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Rec Level -2",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -873657,7 +873657,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Fencing 2",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -873734,7 +873734,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "12"
@@ -873748,7 +873748,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Dragon Atk 4",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -873763,7 +873763,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Wind Res 2",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -874168,7 +874168,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "KO 2",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -874357,7 +874357,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Hunger -10",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -874483,7 +874483,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Eating 2",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -874497,7 +874497,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Eating -1",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -874700,7 +874700,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Stamina 1",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -874735,7 +874735,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -874792,7 +874792,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Ice Atk 2",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -874861,7 +874861,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "12"
@@ -875233,7 +875233,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Sharpness 2",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -875442,7 +875442,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Hunger -5",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -875492,7 +875492,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Carving 4",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -875681,7 +875681,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Evasion 5",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -875715,7 +875715,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -875785,7 +875785,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Constitutn -1",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -875813,7 +875813,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Status -6",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -876065,7 +876065,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Blight Res 2",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -876079,7 +876079,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Water Res -3",
     "Charm Slot": "1",
     "Table No.": "12"
@@ -876331,7 +876331,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Rapid Fire 2",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -876612,7 +876612,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fate 2",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -877109,7 +877109,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Handicraft 3",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -877284,7 +877284,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "ElementAtk 3",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "2",
     "Table No.": "12"
   },
@@ -877318,7 +877318,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Attack -9",
     "Charm Slot": "1",
     "Table No.": "12"
@@ -877353,7 +877353,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Attack -7",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -877501,7 +877501,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stamina 4",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -877612,7 +877612,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "FastCharge 2",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -878137,7 +878137,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Sharpness -2",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -878165,7 +878165,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Carving -3",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -878326,7 +878326,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "ThunderRes 7",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -878369,7 +878369,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fencing 5",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -878431,7 +878431,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -878816,7 +878816,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -878873,7 +878873,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stam Drain 2",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -878984,7 +878984,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -879342,7 +879342,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Normal Up 1",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -879579,7 +879579,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Fire Res 12",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -880048,7 +880048,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Stun 4",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -880259,7 +880259,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Constitutn 2",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -880539,7 +880539,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fencing 5",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -880916,7 +880916,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Tranquilzr 1",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -880972,7 +880972,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Destroyer 2",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -881224,7 +881224,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Evasion 1",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -881407,7 +881407,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Hearing 5",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -881602,7 +881602,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Guard 4",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -882057,7 +882057,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "12"
@@ -882246,7 +882246,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "12"
@@ -882478,7 +882478,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stam Recov 3",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -882666,7 +882666,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Pellet Up 2",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -882911,7 +882911,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "3",
     "Table No.": "12"
@@ -883654,7 +883654,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fire Atk 3",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "1",
     "Table No.": "12"
   },
@@ -884017,7 +884017,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "12"
@@ -884333,7 +884333,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Evade Dist 6",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -884528,7 +884528,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Evasion 1",
     "Charm Slot": "3",
     "Table No.": "12"
@@ -884669,7 +884669,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Sheathing 4",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -885053,7 +885053,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -885109,7 +885109,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Bomb Boost -2",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -885158,14 +885158,14 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Stun 9",
     "Charm Slot": "0",
     "Table No.": "12"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Water Atk -5",
     "Charm Slot": "2",
     "Table No.": "12"
@@ -885466,7 +885466,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Maestro 4",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -885494,7 +885494,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -885740,7 +885740,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Guard Up 5",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -885837,7 +885837,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Potential 3",
     "Charm Slot": "1",
     "Table No.": "12"
@@ -886314,7 +886314,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stamina 5",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -886509,7 +886509,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "12"
@@ -886559,7 +886559,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Tranquilzr 2",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -886601,7 +886601,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Carving 1",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -886762,7 +886762,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Crit Draw 2",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "1",
     "Table No.": "12"
   },
@@ -886845,7 +886845,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Wide-Range -4",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -886901,7 +886901,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Maestro 4",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -886936,7 +886936,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Destroyer -3",
     "Charm Slot": "3",
     "Table No.": "12"
@@ -887055,7 +887055,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "ElementAtk -3",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -887238,7 +887238,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stam Drain 6",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -887308,7 +887308,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fire Atk 7",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -887517,7 +887517,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Constitutn 1",
     "Charm Slot": "2",
     "Table No.": "12"
@@ -887546,7 +887546,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "PunishDraw 2",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -887580,7 +887580,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "12"
@@ -888203,7 +888203,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "ThundrAtk 9",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -888896,7 +888896,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Rec Level 2",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -888924,7 +888924,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -889043,7 +889043,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -889302,7 +889302,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Pierce Up -2",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -889457,7 +889457,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Tenderizer 1",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "2",
     "Table No.": "12"
   },
@@ -889975,7 +889975,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Handicraft 1",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -890234,7 +890234,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Crit Draw 5",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -890380,7 +890380,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Evade Dist 4",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -890849,7 +890849,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Sharpener 5",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -890920,7 +890920,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fencing 4",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -891060,7 +891060,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Guard 4",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "2",
     "Table No.": "12"
   },
@@ -891444,7 +891444,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -891766,7 +891766,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Artillery 4",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -891913,7 +891913,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "ElementAtk -3",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -892123,7 +892123,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Evade Dist -3",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -892277,7 +892277,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -892515,7 +892515,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "12"
@@ -892767,7 +892767,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Ice Atk 9",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -893229,14 +893229,14 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "12"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Evasion 1",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -893313,7 +893313,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Fate 1",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -893376,7 +893376,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Potential -3",
     "Charm Slot": "1",
     "Table No.": "12"
@@ -893474,7 +893474,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Loading 2",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -893488,7 +893488,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Constitutn 1",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -894090,7 +894090,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Guard 3",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -894636,7 +894636,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -894741,7 +894741,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Fencing -3",
     "Charm Slot": "2",
     "Table No.": "12"
@@ -895064,7 +895064,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Crit Draw 3",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -895127,7 +895127,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Blight Res 1",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -895225,7 +895225,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stam Drain 3",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -895582,7 +895582,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Gloves Off 3",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -895659,7 +895659,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Sharpness 1",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "2",
     "Table No.": "12"
   },
@@ -895833,7 +895833,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Evade Dist 2",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -896183,7 +896183,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -896345,7 +896345,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Rec Level 5",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -896561,7 +896561,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Loading 1",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -896617,7 +896617,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Dragon Res -5",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -896680,7 +896680,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Water Atk 3",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -896842,7 +896842,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Rec Level 1",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -897142,7 +897142,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Defense -4",
     "Charm Slot": "1",
     "Table No.": "12"
@@ -897150,7 +897150,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Gloves Off 4",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -897275,7 +897275,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Dragon Atk 7",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -897520,7 +897520,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "3",
     "Table No.": "12"
@@ -897688,7 +897688,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Tranquilzr -2",
     "Charm Slot": "2",
     "Table No.": "12"
@@ -897863,7 +897863,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Evade Dist 4",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -898319,7 +898319,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Crit Draw 5",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -898367,7 +898367,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Loading 3",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -898640,7 +898640,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Fencing -2",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -898816,7 +898816,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Pierce Up 3",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -898948,7 +898948,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Pellet Up 3",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -899690,7 +899690,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Gloves Off -2",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -899823,7 +899823,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Rec Level 4",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -899929,7 +899929,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Water Atk 3",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -899957,7 +899957,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Normal Up 4",
-    "Skill 2": "Reload Speed -2",
+    "Skill 2": "Reload Spd -2",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -900356,7 +900356,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Carving 4",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -900467,14 +900467,14 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Sharpener -6",
     "Charm Slot": "1",
     "Table No.": "12"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "12"
@@ -900699,7 +900699,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Sharpness 4",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -900845,7 +900845,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Blight Res 3",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -900944,7 +900944,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Tranquilzr 1",
-    "Skill 2": "Reload Speed 4",
+    "Skill 2": "Reload Spd 4",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -901140,7 +901140,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stam Recov 6",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -901258,7 +901258,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Fire Atk 3",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -901370,7 +901370,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "ThunderRes 2",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -901574,7 +901574,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Pellet Up 2",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -901623,7 +901623,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Guard Up 6",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -901658,7 +901658,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Stamina 1",
-    "Skill 2": "Reload Speed -3",
+    "Skill 2": "Reload Spd -3",
     "Charm Slot": "1",
     "Table No.": "12"
   },
@@ -901692,7 +901692,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "ThunderRes -3",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -901910,7 +901910,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Guard Up 1",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "2",
     "Table No.": "12"
   },
@@ -902000,7 +902000,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -902252,7 +902252,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "PunishDraw 1",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -902547,7 +902547,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Loading 6",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -902673,7 +902673,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Water Atk 4",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -902715,7 +902715,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Tenderizer 3",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -902778,7 +902778,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Fate 5",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -902882,7 +902882,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "Eating 1",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -902924,7 +902924,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Evasion 4",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -902966,7 +902966,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Dragon Atk -1",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -903008,7 +903008,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Ice Atk 1",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -903127,7 +903127,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "3",
     "Table No.": "12"
@@ -903135,7 +903135,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Normal Up 3",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -903295,7 +903295,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "Sharpener -7",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -903442,7 +903442,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Blight Res 1",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -903820,7 +903820,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Fencing 1",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -903855,7 +903855,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Wind Res -7",
     "Charm Slot": "1",
     "Table No.": "12"
@@ -904352,7 +904352,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Guard Up 2",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -904415,7 +904415,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Evasion 2",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -904465,13 +904465,13 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Ice Atk 1",
-    "Skill 2": "Reload Speed 1",
+    "Skill 2": "Reload Spd 1",
     "Charm Slot": "0",
     "Table No.": "12"
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -904569,7 +904569,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Hearing -2",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -904597,7 +904597,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 2",
+    "Skill 1": "Reload Spd 2",
     "Skill 2": "Health -9",
     "Charm Slot": "1",
     "Table No.": "12"
@@ -904815,7 +904815,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Wind Res 5",
-    "Skill 2": "Reload Speed 2",
+    "Skill 2": "Reload Spd 2",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -904842,7 +904842,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Bomb Boost 1",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -904933,7 +904933,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "12"
@@ -904983,7 +904983,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Ice Atk 2",
-    "Skill 2": "Reload Speed 3",
+    "Skill 2": "Reload Spd 3",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -905108,7 +905108,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "",
     "Charm Slot": "1",
     "Table No.": "12"
@@ -905143,7 +905143,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 4",
+    "Skill 1": "Reload Spd 4",
     "Skill 2": "",
     "Charm Slot": "2",
     "Table No.": "12"
@@ -905220,7 +905220,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 5",
+    "Skill 1": "Reload Spd 5",
     "Skill 2": "",
     "Charm Slot": "0",
     "Table No.": "12"
@@ -906515,7 +906515,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 3",
+    "Skill 1": "Reload Spd 3",
     "Skill 2": "Evasion 3",
     "Charm Slot": "1",
     "Table No.": "12"
@@ -906543,7 +906543,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 1",
+    "Skill 1": "Reload Spd 1",
     "Skill 2": "Rec Speed 8",
     "Charm Slot": "1",
     "Table No.": "12"
@@ -906684,7 +906684,7 @@ const data = [
   {
     "Charm Name": "Dragon Talisman",
     "Skill 1": "Gloves Off 2",
-    "Skill 2": "Reload Speed -1",
+    "Skill 2": "Reload Spd -1",
     "Charm Slot": "0",
     "Table No.": "12"
   },
@@ -906809,7 +906809,7 @@ const data = [
   },
   {
     "Charm Name": "Dragon Talisman",
-    "Skill 1": "Reload Speed 6",
+    "Skill 1": "Reload Spd 6",
     "Skill 2": "Defense -9",
     "Charm Slot": "1",
     "Table No.": "12"
