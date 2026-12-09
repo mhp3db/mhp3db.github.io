@@ -1518,7 +1518,10 @@ var SnS_data = {
       "Flame Sac": 2,
       "Commendation": 1,
       "z": 22222
-    }
+    },
+	"UpgradesTo": [
+      "Eternal Hate"
+    ]
   },
   "Eternal Hate": {
     "Rarity": 5,
