@@ -1,7 +1,11 @@
 @font-face {
     font-family: 'Rodin';
     src: url('SCE-PS3 Rodin LATIN Regular.otf');
-}    
+}  
+
+html, body{
+	overscroll-behavior: none;
+}  
 
 body{
 	font-family: 'Rodin';

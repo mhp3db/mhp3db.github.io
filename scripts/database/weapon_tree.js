@@ -1,48 +1,99 @@
-var tree = document.getElementById("weapon_tree");
-
-function getWeaponTree(currentName, tree = []){
-	tree.push(currentName);
+var base = "";
+function getBase(currentName){
+	base = currentName;
 	for(var name in data){
 		var weapon = data[name];
 		if(weapon["UpgradesTo"] != null && weapon["UpgradesTo"].includes(currentName)){
-			getWeaponTree(name, tree);
+			getBase(name);
 			break;
 		}
 	}
-	return tree;
+	return base;
 }
 
-function weaponTree() {
-	var table = document.createElement("table");
-	table.style.border = "none";
-	table.style.borderBottom = "1px solid #c0c0c0";
-	var tree = getWeaponTree(active_row.id).reverse();
-	var weapon_tree = document.getElementById("weapon_tree");
-	weapon_tree.classList.add("weapon-table");
-	while (weapon_tree.firstChild) weapon_tree.removeChild(weapon_tree.firstChild);
-	for (var i = 0; i < tree.length; i++) {
-		var row_0 = table.insertRow();
-		row_0.id = tree[i];
-		row_0.addEventListener("click", function(event) {
-			showMoreInfo(event, data);
-		});
-		if (tree[i] == active_row.id) row_0.classList.add("active-row");
-		else row_0.classList.remove("active-row");
-		var cell_0 = row_0.insertCell();
-		cell_0.innerHTML = "";
-		if (data[tree[i]]["Craft"]) {
-			cell_0.innerHTML += `<span style="float: right">Craftable</span>`;
-		} else {
-			cell_0.innerHTML += `<span style="float: right">
-				&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp
-			</span>`;
-		}
-
-		cell_0.innerHTML += `<span style="float: left">${(i+1)}</span><span style="display: inline-block; text-align: left; width: 150px;">${tree[i]}</span>`;
-
-	}
+function createTree(currentName, tree, selectedWeapon, n){
+	let li = document.createElement("li");
+	let group = document.createElement("span");
+	let line = document.createElement("span");
+	let expander = document.createElement("span");
+	let text = document.createElement("span");
+	let ul = document.createElement("ul");
 	
+	for(var name in data){
+		var weapon = data[name];
+		if(name == currentName){
+			if(weapon["UpgradesTo"] != null){
+				for(var upgrade of weapon["UpgradesTo"]){
+					createTree(upgrade, ul, selectedWeapon, n+1);
+				}
+				expander.classList.add("expander");
+			}
+			else expander.classList.add("empty-expander");
+			break;
+		}
+	}
+	ul.classList.add("nested");
+	expander.id = currentName;
+	text.textContent = currentName;
+	text.classList.add("link");
+	text.id = currentName;
+	text.addEventListener("click", function(event){
+		showMoreInfo(event, data);
+	});
+	if(currentName == selectedWeapon) text.classList.add("selected");
+	group.classList.add("tree-group");
+	if(n > 0){
+		line.classList.add("expander-line");
+		line.innerHTML = "&angrt;";
+	}
+	group.appendChild(line);
+	group.appendChild(expander);
+	group.appendChild(text);
+	if(data[currentName]["Craft"]){
+		let craftable = document.createElement("span");
+		craftable.textContent = "Craftable";
+		craftable.classList.add("craftable");
+		group.appendChild(craftable);
+	}
+	li.append(group);
+	li.appendChild(ul);
+	tree.appendChild(li);
+}
 
+function toggleWeapon(currentName, selectedWeapon){
+	var toggler = document.getElementsByClassName("expander");
+	for(let i = 0; i < toggler.length; i++){
+		if(toggler[i].id == currentName && currentName != selectedWeapon){
+			toggler[i].click();
+		}
+	}
+	for(var name in data){
+		var weapon = data[name];
+		if(weapon["UpgradesTo"] != null && weapon["UpgradesTo"].includes(currentName)){
+			toggleWeapon(name, selectedWeapon);
+			break;
+		}
+	}
+	return base;
+}
 
-	weapon_tree.appendChild(table);
+function weaponTree(){
+	let currentName = active_row.id;
+	var base_weapons = [];
+	for(var name in data){
+		var base = getBase(name);
+		if(!base_weapons.includes(base)) base_weapons.push(base);
+	}
+
+	let tree = document.getElementById("weapon_tree");
+	tree.innerHTML = "";
+	for(var base of base_weapons) createTree(base, tree, currentName, 0);
+	var toggler = document.getElementsByClassName("expander");
+	for(let i = 0; i < toggler.length; i++){
+		toggler[i].addEventListener("click", function() {
+			this.parentElement.parentElement.querySelector(".nested").classList.toggle("active");
+			this.classList.toggle("expanded");
+		});
+	}
+	toggleWeapon(currentName, currentName);
 }

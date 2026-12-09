@@ -314,6 +314,99 @@ body{
 	border: 1px solid #404040;
 }
 
+.weapon-tree{
+	text-align: left;
+	font-size: 10px;
+	width: 400px;
+}
+
+.weapon-tree ul{
+	list-style-type: none;
+	padding: 0 0 0 20px;
+}
+
+.tree-group{
+	display: block;
+	margin: 0 0 0 -10px;
+	padding: 2px 0;
+	border: solid 1px #404040;
+}
+
+.tree-group:hover{
+	background-color: #4A4A4A;
+}
+
+#tree{
+	margin: 0;
+	padding: 0;
+}
+
+.link{
+	-webkit-user-select: none;
+	-moz-user-select: none;
+	-ms-user-select: none;
+	user-select: none;
+	text-decoration: underline;
+	cursor: pointer;
+	padding-right: 80px;
+}
+
+.empty-expander{
+	margin-right: 20px;
+}
+
+.expander-line{
+	color: #FFFFFF;
+	font-size: 12px;
+	font-weight: bold;
+	text-shadow: none;
+	width: 12px;
+	height: 12px;
+}
+
+.expander{
+	cursor: pointer;
+}
+
+.expander::before{
+	content: "+";
+	color: #000000;
+	font-size: 10px;
+	text-align: center;
+	border: 2px solid #000000;
+	border-radius: 2px;
+	background-color: #FFFFFF;
+	text-shadow: none;
+	display: inline-block;
+	margin-right: 6px;
+	width: 12px;
+	height: 12px;
+}
+
+.expanded::before{
+	content: "-";
+}
+
+.nested{
+	display: none;
+}
+
+.active{
+	display: block;
+}
+
+.selected{
+	background: #346495;
+	color: white;
+	padding: 2px 5px;
+}
+
+.craftable{
+	position: absolute;
+	right: 10px;
+	margin-top: 3px;
+}
+
 @media only screen and (max-width: 600px){
 	.main{
 		width: 100%;
@@ -376,6 +469,10 @@ body{
 	.ammo-table td{
 		font-size: 11px;
 		padding-top: 9px;
+	}
+	
+	.weapon-tree{
+		width: auto;
 	}
 }
 
