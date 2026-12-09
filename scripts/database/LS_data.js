@@ -1293,7 +1293,7 @@ var LS_data = {
       "+0": [39, 5, 13, 16, 4],
       "+1": [39, 5, 13, 16, 11, 5]
     },
-    "Upgrade": {
+	"Craft": {
       "Deviljho Fang": 5,
       "Deviljho Scalp": 2,
       "Deviljho Hide": 3,
