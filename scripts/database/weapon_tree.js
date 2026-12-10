@@ -38,6 +38,7 @@ function createTree(currentName, tree, selectedWeapon, n){
 	text.classList.add("link");
 	text.id = currentName;
 	text.addEventListener("click", function(event){
+		filterTable("Clear");
 		showMoreInfo(event, data);
 	});
 	if(currentName == selectedWeapon) text.classList.add("selected");
